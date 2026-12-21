@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-import gzip, json, os, re, ssl, unicodedata
+import gzip, os, re, unicodedata
 from collections import defaultdict
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta
+from pathlib import Path
 from zoneinfo import ZoneInfo
 import xml.etree.ElementTree as ET
 import requests
@@ -10,7 +11,7 @@ from bs4 import BeautifulSoup
 
 IST = ZoneInfo("Europe/Istanbul")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0 Safari/537.36"}
-DATA = {}  # norm -> {name, sources:{kaynak:[program]}}
+DATA = {}
 
 def norm(name):
     n = (name or "").upper()
@@ -47,11 +48,11 @@ def fetch_dsmart():
     channels = [
         ("Movie Smart Classic",246150),("Movie Smart Türk",246147),("Sport Smart",246003),
         ("Sport Smart 2",246171),("Çocuk Smart",246012),("Dizi Smart Max",246015),
-        ("【entity-National Geographic¦canonical_name=National Geographic】",246180),("【entity-National Geographic WILD¦canonical_name=National Geographic WILD】",246183),("Cosmo En",1301767),
+        ("National Geographic",246180),("National Geographic WILD",246183),("Cosmo En",1301767),
         ("Viasat History",246054),("Docu Screen",245976),("Love Nature",246189),
-        ("【entity-Discovery Channel¦canonical_name=Discovery Channel】",245964),("Discovery ID",245955),("Fashion TV",245982),
+        ("Discovery Channel",245964),("Discovery ID",245955),("Fashion TV",245982),
         ("SZC TV",246240),("Show Max",246165),("Dream TV",246093),("Baby TV",245952),
-        ("Azoomee",246168),("BBC FIRST",1314412),("【entity-Kanal D¦canonical_name=Kanal D】",245931),("【entity-FX¦canonical_name=FX】",246186),
+        ("Azoomee",246168),("BBC FIRST",1314412),("Kanal D",245931),("FX",246186),
     ]
     today = datetime.now(IST).date()
     for name, cms in channels:
@@ -60,8 +61,8 @@ def fetch_dsmart():
                 params={"includeEnding":"true","fillResponse":"true","key":key,"cmsId":cms,
                         "startDate":str(today),"endDate":str(today+timedelta(days=6)),
                         "timezone":"03","lang":"tr"}, headers=UA, timeout=60)
-            r.raise_for_status(); items = r.json(); out = []
-            for it in items:
+            r.raise_for_status(); out = []
+            for it in r.json():
                 if int(it.get("statusCode",0)) != 200: continue
                 d = str(it.get("date",""))[:10]
                 try:
@@ -96,13 +97,12 @@ def fetch_openepg():
 
 # ---------------- TURKSAT ----------------
 def fetch_turksat():
-    ctx = ssl._create_unverified_context(); today = datetime.now(IST).date()
+    today = datetime.now(IST).date()
     for i in range(7):
         day = today + timedelta(days=i)
         try:
-            req = requests.get(f"https://www.turksatkablo.com.tr/userUpload/EPG/{day.day}.json",
-                               headers=UA, timeout=60, verify=False)
-            data = req.json()
+            data = requests.get(f"https://www.turksatkablo.com.tr/userUpload/EPG/{day.day}.json",
+                                headers=UA, timeout=60, verify=False).json()
         except Exception as e:
             print(f"turksat {day} HATA: {e}"); continue
         for item in data.get("k", []):
@@ -252,10 +252,7 @@ def fetch_tivibu():
                     rows = page.evaluate(EXTRACT_JS)
                 except Exception: continue
                 for row in rows:
-                    parsed = []
-                    for line in row["items"]:
-                        m = tre.search(clean(line))
-                        if m: parsed.append(m)
+                    parsed = [m for m in (tre.search(clean(x)) for x in row["items"]) if m]
                     if not parsed: continue
                     first = int(parsed[0].group("sh"))*60+int(parsed[0].group("sm"))
                     roll = any(int(parsed[i].group("sh"))*60+int(parsed[i].group("sm")) <
@@ -276,6 +273,47 @@ def fetch_tivibu():
             print(f"tivibu {path} tamam")
         browser.close()
 
+# ---------------- M3U TVG-ID DUZELT ----------------
+ALIAS = {"star":"startv","show":"showtv","beyaz":"beyaztv",
+         "tabiitv":"tabii","tabiitvtr":"tabii","tv2":"teve2",
+         "gzt":"gzttv","flash":"flashtv"}
+
+def fix_m3u(selected):
+    m3u = Path("mirti68.m3u")
+    if not m3u.exists():
+        print("mirti68.m3u yok, tvg-id duzeltme atlandi"); return
+    epg, ids = {}, set()
+    for ch in selected:
+        epg[norm(ch["name"]).lower()] = ch["id"]
+        epg[ch["id"]] = ch["id"]; ids.add(ch["id"])
+    def find(display, tvg_name, old_id):
+        for aday in [display, tvg_name, old_id]:
+            k = norm(re.sub(r"[^A-Za-z0-9ÇĞİÖŞÜçğıöşü ]", " ", aday or "")).lower()
+            if k in epg: return epg[k]
+            if k in ALIAS and ALIAS[k] in ids: return ALIAS[k]
+        return None
+    lines = m3u.read_text(encoding="utf-8", errors="ignore").splitlines()
+    out, duzelen, eklenen, eslesmeyen = [], 0, 0, []
+    for line in lines:
+        if not line.startswith("#EXTINF"):
+            out.append(line); continue
+        display = line.rsplit(",", 1)[-1] if "," in line else ""
+        m_name = re.search(r'tvg-name="([^"]*)"', line)
+        m_id = re.search(r'tvg-id="([^"]*)"', line)
+        tid = find(display, m_name.group(1) if m_name else "",
+                   m_id.group(1) if m_id else "")
+        if not tid:
+            eslesmeyen.append(display.strip()); out.append(line); continue
+        if m_id:
+            if m_id.group(1) != tid:
+                line = line[:m_id.start(1)] + tid + line[m_id.end(1):]; duzelen += 1
+        else:
+            line = line.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-id="{tid}"', 1); eklenen += 1
+        out.append(line)
+    m3u.write_text("\n".join(out) + "\n", encoding="utf-8")
+    Path("eslesmeyen.txt").write_text("\n".join(sorted(set(eslesmeyen))), encoding="utf-8")
+    print(f"M3U tvg-id duzelen: {duzelen} | eklenen: {eklenen} | eslesmeyen: {len(set(eslesmeyen))}")
+
 # ---------------- BIRLESTIR ----------------
 def build():
     if not DATA: raise SystemExit("HATA: hic yayin cekilemedi, eski epg.xml korundu")
@@ -289,11 +327,11 @@ def build():
             if len(ps) > len(best): best_src, best = src, ps
         selected.append({"name":ch["name"],"id":slug(ch["name"]),"source":best_src,
                          "programs":best,"all":{s:len(v) for s,v in ch["sources"].items()}})
-    seen = {}
+    seen = set()
     for ch in sorted(selected, key=lambda x: x["id"]):
         base, i = ch["id"], 2
         while base in seen: base = f"{ch['id']}_{i}"; i += 1
-        ch["id"] = base; seen[base] = True
+        ch["id"] = base; seen.add(base)
     selected.sort(key=lambda x: x["name"].casefold())
     total = sum(len(c["programs"]) for c in selected)
     if not total: raise SystemExit("HATA: program yok, eski epg.xml korundu")
@@ -320,6 +358,7 @@ def build():
             f.write(f"{i:4} | {ch['name']} | tvg-id={ch['id']} | secilen={ch['source']} ({len(ch['programs'])} program) | {diger}\n")
     with open("tvg_id_listesi.txt","w",encoding="utf-8") as f:
         for ch in selected: f.write(f"{ch['name']}={ch['id']}\n")
+    fix_m3u(selected)
     print(f"\nTAMAM: {len(selected)} kanal, {total} program")
 
 if __name__ == "__main__":
