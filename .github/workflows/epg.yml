@@ -1,84 +1,35 @@
 name: MIRTI68 EPG
-
 on:
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
-
 permissions:
   contents: write
-
 concurrency:
   group: mirti68-epg
   cancel-in-progress: false
-
 jobs:
   epg:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-
     steps:
-      - name: Repo indir
-        uses: actions/checkout@v4
-
-      - name: Node kur
-        uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-
-      - name: Python kur
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Paketleri kur
-        run: |
-          npm install 【entity-axios¦canonical_name=axios】
+      - run: |
           pip install requests beautifulsoup4 playwright
           playwright install --with-deps chromium
-
-      - name: D-Smart EPG
-        continue-on-error: true
+      - name: Yayinlari cek ve epg.xml yap
         env:
           DS_MART_API_KEY: ${{ secrets.DS_MART_API_KEY }}
-        run: node dsmart.js
-
-      - name: TV+ EPG
-        continue-on-error: true
-        run: node tvplus.js
-
-      - name: ShowMax EPG
-        continue-on-error: true
-        run: node showmax.js
-
-      - name: Koza TV EPG
-        continue-on-error: true
-        run: python kozatv.py
-
-      - name: Open-EPG
-        continue-on-error: true
-        run: python openepg.py
-
-      - name: Turksat Kablo EPG
-        continue-on-error: true
-        run: python turksat.py
-
-      - name: Tivibu EPG
-        continue-on-error: true
-        run: python tivibu.py
-
-      - name: Hepsini birlestir epg.xml yap
-        run: python merge_epg.py
-
-      - name: Sonucu goster
-        run: |
-          ls -lh *.xml *.xml.gz *.txt
+        run: python epg.py
+      - run: |
+          ls -lh epg.xml epg.xml.gz kanal_listesi.txt tvg_id_listesi.txt
           head -20 kanal_listesi.txt
-
-      - name: GitHuba yukle
-        run: |
+      - run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add epg.xml epg.xml.gz kanal_listesi.txt tvg_id_listesi.txt dsmart.xml tvplus.xml showmax.xml kozatv.xml openepg.xml turksat.xml tivibu.xml
+          git add epg.xml epg.xml.gz kanal_listesi.txt tvg_id_listesi.txt
           git diff --cached --quiet && echo "Degisiklik yok" || git commit -m "EPG guncellendi"
           git push
