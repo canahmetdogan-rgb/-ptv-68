@@ -1,4 +1,4 @@
-TOPLAM KANAL: 537 | TOPLAM PROGRAM: 81689
+TOPLAM KANAL: 537 | TOPLAM PROGRAM: 81673
 ==========================================================================================
    1 | 24 | tvg-id=24 | secilen=turksat (137 program) | tvplus:0, turksat:274, tivibu:106
    2 | 24.tr | tvg-id=24tr | secilen=openepg (61 program) | openepg:61
@@ -135,7 +135,7 @@ TOPLAM KANAL: 537 | TOPLAM PROGRAM: 81689
  133 | Diyanet TV | tvg-id=diyanettv | secilen=turksat (259 program) | turksat:259, tivibu:148
  134 | Diyanet TV.tr | tvg-id=diyanettvtr | secilen=openepg (76 program) | openepg:76
  135 | DiziSmart Max.tr | tvg-id=dizismartmaxtr | secilen=openepg (30 program) | openepg:30
- 136 | DİNİ MUSİKİ | tvg-id=dinimusiki | secilen=tivibu (57 program) | tivibu:59
+ 136 | DİNİ MUSİKİ | tvg-id=dinimusiki | secilen=tivibu (49 program) | tivibu:50
  137 | DİNİ MUSİKİ.tr | tvg-id=dinimusikitr | secilen=openepg (28 program) | openepg:28
  138 | DMAX | tvg-id=dmax | secilen=turksat (213 program) | tvplus:0, turksat:426, tivibu:196
  139 | DMAX.tr | tvg-id=dmaxtr | secilen=openepg (81 program) | openepg:81
@@ -173,7 +173,7 @@ TOPLAM KANAL: 537 | TOPLAM PROGRAM: 81689
  171 | Eurosport 2.tr | tvg-id=eurosport2tr | secilen=openepg (50 program) | openepg:50
  172 | Fashion TV.tr | tvg-id=fashiontvtr | secilen=openepg (116 program) | openepg:116
  173 | FAST AND FUN.tr | tvg-id=fastandfuntr | secilen=openepg (15 program) | openepg:15
- 174 | FB TV | tvg-id=fbtv | secilen=turksat (212 program) | turksat:212, tivibu:66
+ 174 | FB TV | tvg-id=fbtv | secilen=turksat (212 program) | turksat:212, tivibu:65
  175 | FB TV.tr | tvg-id=fbtvtr | secilen=openepg (69 program) | openepg:69
  176 | FIGHT NETWORK | tvg-id=fightnetwork | secilen=tivibu (47 program) | tivibu:47
  177 | FIGHT NETWORK.tr | tvg-id=fightnetworktr | secilen=openepg (56 program) | openepg:56
@@ -300,7 +300,7 @@ TOPLAM KANAL: 537 | TOPLAM PROGRAM: 81689
  298 | Nick Jr.tr | tvg-id=nickjrtr | secilen=openepg (186 program) | openepg:186
  299 | NICKELODEON | tvg-id=nickelodeon | secilen=tivibu (144 program) | tivibu:144
  300 | Nickelodeon.tr | tvg-id=nickelodeontr | secilen=openepg (158 program) | openepg:158
- 301 | NICKTOONS | tvg-id=nicktoons | secilen=tivibu (149 program) | tivibu:150
+ 301 | NICKTOONS | tvg-id=nicktoons | secilen=tivibu (148 program) | tivibu:149
  302 | NICKTOONS.tr | tvg-id=nicktoonstr | secilen=openepg (165 program) | openepg:165
  303 | NOW | tvg-id=now | secilen=turksat (97 program) | tvplus:0, turksat:194, tivibu:99
  304 | NOW.tr | tvg-id=nowtr | secilen=openepg (33 program) | openepg:33
@@ -400,7 +400,7 @@ TOPLAM KANAL: 537 | TOPLAM PROGRAM: 81689
  398 | TARIM TV.tr | tvg-id=tarimtvtr | secilen=openepg (15 program) | openepg:15
  399 | TARİH TV.tr | tvg-id=tarihtvtr | secilen=openepg (71 program) | openepg:71
  400 | Tay TV.tr | tvg-id=taytvtr | secilen=openepg (27 program) | openepg:27
- 401 | TAŞ PLAK | tvg-id=tasplak | secilen=tivibu (56 program) | tivibu:56
+ 401 | TAŞ PLAK | tvg-id=tasplak | secilen=tivibu (48 program) | tivibu:48
  402 | TAŞ PLAK.tr | tvg-id=tasplaktr | secilen=openepg (28 program) | openepg:28
  403 | TELE 1 | tvg-id=tele1 | secilen=turksat (129 program) | tvplus:0, turksat:129
  404 | TELE 1.tr | tvg-id=tele1tr | secilen=openepg (17 program) | openepg:17
@@ -471,7 +471,7 @@ TOPLAM KANAL: 537 | TOPLAM PROGRAM: 81689
  469 | TRT Türk.tr | tvg-id=trtturktr | secilen=openepg (71 program) | openepg:71
  470 | TRT World | tvg-id=trtworld | secilen=turksat (317 program) | turksat:317
  471 | TRT World.tr | tvg-id=trtworldtr | secilen=openepg (111 program) | openepg:111
- 472 | TRT ÇOCUK | tvg-id=trtcocuk | secilen=turksat (484 program) | tvplus:0, turksat:968, tivibu:338
+ 472 | TRT ÇOCUK | tvg-id=trtcocuk | secilen=turksat (484 program) | tvplus:0, turksat:968, tivibu:337
  473 | TRT Çocuk.tr | tvg-id=trtcocuktr | secilen=openepg (166 program) | openepg:166
  474 | TURKHABER.tr | tvg-id=turkhabertr | secilen=openepg (53 program) | openepg:53
  475 | tv 100 | tvg-id=tv100 | secilen=turksat (71 program) | tvplus:0, turksat:71, tivibu:31
@@ -506,7 +506,7 @@ TOPLAM KANAL: 537 | TOPLAM PROGRAM: 81689
  504 | TYT Türk.tr | tvg-id=tytturktr | secilen=openepg (56 program) | openepg:56
  505 | TÜRK HALK MÜZİĞİ | tvg-id=turkhalkmuzigi | secilen=tivibu (56 program) | tivibu:56
  506 | TÜRK HALK MÜZİĞİ.tr | tvg-id=turkhalkmuzigitr | secilen=openepg (28 program) | openepg:28
- 507 | TÜRK SANAT MÜZİĞİ | tvg-id=turksanatmuzigi | secilen=tivibu (56 program) | tivibu:56
+ 507 | TÜRK SANAT MÜZİĞİ | tvg-id=turksanatmuzigi | secilen=tivibu (57 program) | tivibu:57
  508 | TÜRK SANAT MÜZİĞİ.tr | tvg-id=turksanatmuzigitr | secilen=openepg (28 program) | openepg:28
  509 | Türkmeneli TV | tvg-id=turkmenelitv | secilen=turksat (214 program) | turksat:214
  510 | Türkmeneli TV.tr | tvg-id=turkmenelitvtr | secilen=openepg (84 program) | openepg:84

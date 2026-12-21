@@ -93277,30 +93277,6 @@
   <programme start="20261227210000 +0300" stop="20261228000000 +0300" channel="dinimusiki">
     <title lang="tr">Tivibu'nun Renkli Dünyası</title>
   </programme>
-  <programme start="20261228000000 +0300" stop="20261228030000 +0300" channel="dinimusiki">
-    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
-  </programme>
-  <programme start="20261228030000 +0300" stop="20261228060000 +0300" channel="dinimusiki">
-    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
-  </programme>
-  <programme start="20261228060000 +0300" stop="20261228090000 +0300" channel="dinimusiki">
-    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
-  </programme>
-  <programme start="20261228090000 +0300" stop="20261228120000 +0300" channel="dinimusiki">
-    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
-  </programme>
-  <programme start="20261228120000 +0300" stop="20261228150000 +0300" channel="dinimusiki">
-    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
-  </programme>
-  <programme start="20261228150000 +0300" stop="20261228180000 +0300" channel="dinimusiki">
-    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
-  </programme>
-  <programme start="20261228180000 +0300" stop="20261228210000 +0300" channel="dinimusiki">
-    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
-  </programme>
-  <programme start="20261228210000 +0300" stop="20261229000000 +0300" channel="dinimusiki">
-    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
-  </programme>
   <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="dinimusikitr">
     <title lang="tr">Tasavvufi Geceler</title>
     <desc lang="tr">En sevilen Tasavvuf müzikleri...</desc>
@@ -97412,28 +97388,28 @@
     <title lang="tr">Türkülü Geceler Eğlence</title>
   </programme>
   <programme start="20261227000000 +0300" stop="20261227030000 +0300" channel="dreamturktv">
-    <title lang="tr">Çeşm-i Siyah Geceler Eğlence</title>
+    <title lang="tr">Gece Kirpikli Şarkılar Eğlence</title>
   </programme>
   <programme start="20261227030000 +0300" stop="20261227060000 +0300" channel="dreamturktv">
-    <title lang="tr">Çeşm-i Siyah Geceler Eğlence</title>
+    <title lang="tr">Gökyüzünde Yalnız Gezen Şarkılar Eğlence</title>
   </programme>
   <programme start="20261227060000 +0300" stop="20261227090000 +0300" channel="dreamturktv">
-    <title lang="tr">Bülbül Saati Eğlence</title>
+    <title lang="tr">Günü Ağartan Şarkılar Eğlence</title>
   </programme>
   <programme start="20261227090000 +0300" stop="20261227120000 +0300" channel="dreamturktv">
-    <title lang="tr">Türkülü Saatler Eğlence</title>
+    <title lang="tr">Gönül Kahvesi Eğlence</title>
   </programme>
   <programme start="20261227120000 +0300" stop="20261227150000 +0300" channel="dreamturktv">
-    <title lang="tr">Dost Bağı Saatler Eğlence</title>
+    <title lang="tr">HayatSevince Güzel Eğlence</title>
   </programme>
   <programme start="20261227150000 +0300" stop="20261227180000 +0300" channel="dreamturktv">
-    <title lang="tr">Yurttan Ezgiler Eğlence</title>
+    <title lang="tr">Enginde Yavaş Yavaş Eğlence</title>
   </programme>
   <programme start="20261227180000 +0300" stop="20261227210000 +0300" channel="dreamturktv">
-    <title lang="tr">THM'nin En Sevilenleri Eğlence</title>
+    <title lang="tr">Dönülmez Akşamlar Eğlence</title>
   </programme>
   <programme start="20261227210000 +0300" stop="20261228000000 +0300" channel="dreamturktv">
-    <title lang="tr">Türkülü Geceler Eğlence</title>
+    <title lang="tr">Huysuz Ve Tatlı Gece Eğlence</title>
   </programme>
   <programme start="20261220004500 +0000" stop="20261220040000 +0000" channel="dreamturktvtr">
     <title lang="tr">Dream Türk En İyiler</title>
@@ -174622,8 +174598,8 @@
   <programme start="20261221154500 +0300" stop="20261221160000 +0300" channel="minikacocuk">
     <title lang="tr">Jonny Jetboy</title>
   </programme>
-  <programme start="20261221160000 +0300" stop="20261221161500 +0300" channel="minikacocuk">
-    <title lang="tr">Cleo - Cuquin</title>
+  <programme start="20261221160000 +0300" stop="20261221161400 +0300" channel="minikacocuk">
+    <title lang="tr">Cleo - Cuquin - 21.12.2026</title>
   </programme>
   <programme start="20261221161500 +0300" stop="20261221162000 +0300" channel="minikacocuk">
     <title lang="tr">Paris Ve Patili Dostları</title>
@@ -192795,10 +192771,7 @@
     <title lang="tr">Patrick Star Show</title>
   </programme>
   <programme start="20261221153800 +0300" stop="20261221160100 +0300" channel="nicktoons">
-    <title lang="tr">Madagaskar Penguenleri</title>
-  </programme>
-  <programme start="20261221160100 +0300" stop="20261221161300 +0300" channel="nicktoons">
-    <title lang="tr">Madagaskar Penguenleri</title>
+    <title lang="tr">Madagaskar Penguenleri - 21.12.2026</title>
   </programme>
   <programme start="20261221161300 +0300" stop="20261221163600 +0300" channel="nicktoons">
     <title lang="tr">Madagaskar Penguenleri</title>
@@ -196876,28 +196849,28 @@
     <title lang="tr">Romantik Akşamlar Eğlence</title>
   </programme>
   <programme start="20261227000000 +0300" stop="20261227030000 +0300" channel="number1turk">
-    <title lang="tr">Romantik Geceler Eğlence</title>
+    <title lang="tr">Çeşm-i Siyah Geceler Eğlence</title>
   </programme>
   <programme start="20261227030000 +0300" stop="20261227060000 +0300" channel="number1turk">
-    <title lang="tr">Slow Geceler Eğlence</title>
+    <title lang="tr">Çeşm-i Siyah Geceler Eğlence</title>
   </programme>
   <programme start="20261227060000 +0300" stop="20261227090000 +0300" channel="number1turk">
-    <title lang="tr">Slow Sabahlar Eğlence</title>
+    <title lang="tr">Bülbül Saati Eğlence</title>
   </programme>
   <programme start="20261227090000 +0300" stop="20261227120000 +0300" channel="number1turk">
-    <title lang="tr">Romantik Saatler Eğlence</title>
+    <title lang="tr">Türkülü Saatler Eğlence</title>
   </programme>
   <programme start="20261227120000 +0300" stop="20261227150000 +0300" channel="number1turk">
-    <title lang="tr">Slow Saatler Eğlence</title>
+    <title lang="tr">Dost Bağı Saatler Eğlence</title>
   </programme>
   <programme start="20261227150000 +0300" stop="20261227180000 +0300" channel="number1turk">
-    <title lang="tr">Slow'un En'leri Eğlence</title>
+    <title lang="tr">Yurttan Ezgiler Eğlence</title>
   </programme>
   <programme start="20261227180000 +0300" stop="20261227210000 +0300" channel="number1turk">
-    <title lang="tr">Unutulmaz Slowlar Eğlence</title>
+    <title lang="tr">THM'nin En Sevilenleri Eğlence</title>
   </programme>
   <programme start="20261227210000 +0300" stop="20261228000000 +0300" channel="number1turk">
-    <title lang="tr">Romantik Akşamlar Eğlence</title>
+    <title lang="tr">Türkülü Geceler Eğlence</title>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="number1turktr">
     <title lang="tr">1 Numara</title>
@@ -199097,28 +199070,28 @@
     <title lang="tr">Huysuz Ve Tatlı Gece Eğlence</title>
   </programme>
   <programme start="20261227000000 +0300" stop="20261227030000 +0300" channel="powertv">
-    <title lang="tr">Gece Kirpikli Şarkılar Eğlence</title>
+    <title lang="tr">Taş Plak Geceleri Eğlence</title>
   </programme>
   <programme start="20261227030000 +0300" stop="20261227060000 +0300" channel="powertv">
-    <title lang="tr">Gökyüzünde Yalnız Gezen Şarkılar Eğlence</title>
+    <title lang="tr">Taş Plak Geceleri Eğlence</title>
   </programme>
   <programme start="20261227060000 +0300" stop="20261227090000 +0300" channel="powertv">
-    <title lang="tr">Günü Ağartan Şarkılar Eğlence</title>
+    <title lang="tr">Güne Merhaba Eğlence</title>
   </programme>
   <programme start="20261227090000 +0300" stop="20261227120000 +0300" channel="powertv">
-    <title lang="tr">Gönül Kahvesi Eğlence</title>
+    <title lang="tr">Nerede O Eski Şarkılar Eğlence</title>
   </programme>
   <programme start="20261227120000 +0300" stop="20261227150000 +0300" channel="powertv">
-    <title lang="tr">HayatSevince Güzel Eğlence</title>
+    <title lang="tr">Taş Plak'ın En'leri Eğlence</title>
   </programme>
   <programme start="20261227150000 +0300" stop="20261227180000 +0300" channel="powertv">
-    <title lang="tr">Enginde Yavaş Yavaş Eğlence</title>
+    <title lang="tr">Unutulmayan Taş Plaklar Eğlence</title>
   </programme>
   <programme start="20261227180000 +0300" stop="20261227210000 +0300" channel="powertv">
-    <title lang="tr">Dönülmez Akşamlar Eğlence</title>
+    <title lang="tr">Taş Plak'lı Yıllar Eğlence</title>
   </programme>
   <programme start="20261227210000 +0300" stop="20261228000000 +0300" channel="powertv">
-    <title lang="tr">Huysuz Ve Tatlı Gece Eğlence</title>
+    <title lang="tr">Taş Plak Akşamlar Eğlence</title>
   </programme>
   <programme start="20261220200000 +0000" stop="20261221040000 +0000" channel="powertvtr">
     <title lang="tr">All Time Hits</title>
@@ -199410,28 +199383,28 @@
     <title lang="tr">Taş Plak Akşamlar Eğlence</title>
   </programme>
   <programme start="20261227000000 +0300" stop="20261227030000 +0300" channel="powerturk">
-    <title lang="tr">Taş Plak Geceleri Eğlence</title>
+    <title lang="tr">Tasavvufi Geceler Eğlence</title>
   </programme>
   <programme start="20261227030000 +0300" stop="20261227060000 +0300" channel="powerturk">
-    <title lang="tr">Taş Plak Geceleri Eğlence</title>
+    <title lang="tr">Tasavvufi Geceler Eğlence</title>
   </programme>
   <programme start="20261227060000 +0300" stop="20261227090000 +0300" channel="powerturk">
-    <title lang="tr">Güne Merhaba Eğlence</title>
+    <title lang="tr">Kerahat Vakti Eğlence</title>
   </programme>
   <programme start="20261227090000 +0300" stop="20261227120000 +0300" channel="powerturk">
-    <title lang="tr">Nerede O Eski Şarkılar Eğlence</title>
+    <title lang="tr">Tasavvufi Saatler Eğlence</title>
   </programme>
-  <programme start="20261227120000 +0300" stop="20261227150000 +0300" channel="powerturk">
-    <title lang="tr">Taş Plak'ın En'leri Eğlence</title>
+  <programme start="20261227120000 +0300" stop="20261227174500 +0300" channel="powerturk">
+    <title lang="tr">Tasavvuf'ta Gün Ortası Eğlence</title>
   </programme>
-  <programme start="20261227150000 +0300" stop="20261227180000 +0300" channel="powerturk">
-    <title lang="tr">Unutulmayan Taş Plaklar Eğlence</title>
+  <programme start="20261227174500 +0300" stop="20261227180000 +0300" channel="powerturk">
+    <title lang="tr">Tasavvuf'ta Gün Ortası Eğlence</title>
   </programme>
   <programme start="20261227180000 +0300" stop="20261227210000 +0300" channel="powerturk">
-    <title lang="tr">Taş Plak'lı Yıllar Eğlence</title>
+    <title lang="tr">Huzurlu Saatler Eğlence</title>
   </programme>
   <programme start="20261227210000 +0300" stop="20261228000000 +0300" channel="powerturk">
-    <title lang="tr">Taş Plak Akşamlar Eğlence</title>
+    <title lang="tr">Kandil Saati Eğlence</title>
   </programme>
   <programme start="20261220210000 +0000" stop="20261221032500 +0000" channel="powerturktr">
     <title lang="tr">%100 Hit</title>
@@ -206847,8 +206820,8 @@
   <programme start="20261221110500 +0300" stop="20261221122500 +0300" channel="showtv">
     <title lang="tr">Menekşe</title>
   </programme>
-  <programme start="20261221122500 +0300" stop="20261221150000 +0300" channel="showtv">
-    <title lang="tr">Gelin Evi</title>
+  <programme start="20261221122500 +0300" stop="20261221145700 +0300" channel="showtv">
+    <title lang="tr">Gelin Evi - 21.12.2026</title>
   </programme>
   <programme start="20261221150000 +0300" stop="20261221161500 +0300" channel="showtv">
     <title lang="tr">Bahar</title>
@@ -218417,30 +218390,6 @@
     <title lang="tr">En Rocklar Eğlence</title>
   </programme>
   <programme start="20261226210000 +0300" stop="20261227000000 +0300" channel="tasplak">
-    <title lang="tr">Rock Geceler Eğlence</title>
-  </programme>
-  <programme start="20261227000000 +0300" stop="20261227030000 +0300" channel="tasplak">
-    <title lang="tr">Rock'ın Olmazsa Olmazları Eğlence</title>
-  </programme>
-  <programme start="20261227030000 +0300" stop="20261227060000 +0300" channel="tasplak">
-    <title lang="tr">Kült Rocklar Eğlence</title>
-  </programme>
-  <programme start="20261227060000 +0300" stop="20261227090000 +0300" channel="tasplak">
-    <title lang="tr">Rockstar Eğlence</title>
-  </programme>
-  <programme start="20261227090000 +0300" stop="20261227120000 +0300" channel="tasplak">
-    <title lang="tr">Rock Mix Eğlence</title>
-  </programme>
-  <programme start="20261227120000 +0300" stop="20261227150000 +0300" channel="tasplak">
-    <title lang="tr">Enerjik Rock Eğlence</title>
-  </programme>
-  <programme start="20261227150000 +0300" stop="20261227180000 +0300" channel="tasplak">
-    <title lang="tr">Unutulmaz Rocklar Eğlence</title>
-  </programme>
-  <programme start="20261227180000 +0300" stop="20261227210000 +0300" channel="tasplak">
-    <title lang="tr">En Rocklar Eğlence</title>
-  </programme>
-  <programme start="20261227210000 +0300" stop="20261228000000 +0300" channel="tasplak">
     <title lang="tr">Rock Geceler Eğlence</title>
   </programme>
   <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="tasplaktr">
@@ -264958,28 +264907,28 @@
     <title lang="tr">İyi Geceler 90'lar Eğlence</title>
   </programme>
   <programme start="20261227000000 +0300" stop="20261227030000 +0300" channel="turkhalkmuzigi">
-    <title lang="tr">Unutulmaz 90'lar Eğlence</title>
+    <title lang="tr">Rock'ın Olmazsa Olmazları Eğlence</title>
   </programme>
   <programme start="20261227030000 +0300" stop="20261227060000 +0300" channel="turkhalkmuzigi">
-    <title lang="tr">Unutulmaz 90'lar Eğlence</title>
+    <title lang="tr">Kült Rocklar Eğlence</title>
   </programme>
   <programme start="20261227060000 +0300" stop="20261227090000 +0300" channel="turkhalkmuzigi">
-    <title lang="tr">Günaydın 90'lar Eğlence</title>
+    <title lang="tr">Rockstar Eğlence</title>
   </programme>
   <programme start="20261227090000 +0300" stop="20261227120000 +0300" channel="turkhalkmuzigi">
-    <title lang="tr">90'larda Kahve Zamanı Eğlence</title>
+    <title lang="tr">Rock Mix Eğlence</title>
   </programme>
   <programme start="20261227120000 +0300" stop="20261227150000 +0300" channel="turkhalkmuzigi">
-    <title lang="tr">90'larda Gün Ortası Eğlence</title>
+    <title lang="tr">Enerjik Rock Eğlence</title>
   </programme>
   <programme start="20261227150000 +0300" stop="20261227180000 +0300" channel="turkhalkmuzigi">
-    <title lang="tr">90'larda Eğlence Eğlence</title>
+    <title lang="tr">Unutulmaz Rocklar Eğlence</title>
   </programme>
   <programme start="20261227180000 +0300" stop="20261227210000 +0300" channel="turkhalkmuzigi">
-    <title lang="tr">90'larda Eve Dönüş Eğlence</title>
+    <title lang="tr">En Rocklar Eğlence</title>
   </programme>
   <programme start="20261227210000 +0300" stop="20261228000000 +0300" channel="turkhalkmuzigi">
-    <title lang="tr">İyi Geceler 90'lar Eğlence</title>
+    <title lang="tr">Rock Geceler Eğlence</title>
   </programme>
   <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="turkhalkmuzigitr">
     <title lang="tr">Çeşm-i Siyah Geceler</title>
@@ -265237,29 +265186,32 @@
   <programme start="20261226210000 +0300" stop="20261227000000 +0300" channel="turksanatmuzigi">
     <title lang="tr">Enerjik Gece Eğlence</title>
   </programme>
-  <programme start="20261227000000 +0300" stop="20261227030000 +0300" channel="turksanatmuzigi">
-    <title lang="tr">Eğlence Zamanı Eğlence</title>
-  </programme>
-  <programme start="20261227030000 +0300" stop="20261227060000 +0300" channel="turksanatmuzigi">
-    <title lang="tr">Pop'un Zirvesi Eğlence</title>
-  </programme>
-  <programme start="20261227060000 +0300" stop="20261227090000 +0300" channel="turksanatmuzigi">
-    <title lang="tr">Enerjik Gün Eğlence</title>
-  </programme>
-  <programme start="20261227090000 +0300" stop="20261227120000 +0300" channel="turksanatmuzigi">
-    <title lang="tr">Pop'un En'leri Eğlence</title>
-  </programme>
-  <programme start="20261227120000 +0300" stop="20261227150000 +0300" channel="turksanatmuzigi">
-    <title lang="tr">Pop Saati Eğlence</title>
-  </programme>
   <programme start="20261227150000 +0300" stop="20261227180000 +0300" channel="turksanatmuzigi">
-    <title lang="tr">Dünya Listeleri Eğlence</title>
+    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
   </programme>
-  <programme start="20261227180000 +0300" stop="20261227210000 +0300" channel="turksanatmuzigi">
-    <title lang="tr">Oturmak Yok Eğlence</title>
+  <programme start="20261228000000 +0300" stop="20261228030000 +0300" channel="turksanatmuzigi">
+    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
   </programme>
-  <programme start="20261227210000 +0300" stop="20261228000000 +0300" channel="turksanatmuzigi">
-    <title lang="tr">Enerjik Gece Eğlence</title>
+  <programme start="20261228030000 +0300" stop="20261228060000 +0300" channel="turksanatmuzigi">
+    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228090000 +0300" channel="turksanatmuzigi">
+    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228120000 +0300" channel="turksanatmuzigi">
+    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228150000 +0300" channel="turksanatmuzigi">
+    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228180000 +0300" channel="turksanatmuzigi">
+    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228210000 +0300" channel="turksanatmuzigi">
+    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261229000000 +0300" channel="turksanatmuzigi">
+    <title lang="tr">Tivibu'nun Renkli Dünyası</title>
   </programme>
   <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="turksanatmuzigitr">
     <title lang="tr">Gece Kirpikli Şarkılar</title>
@@ -266496,28 +266448,28 @@
     <title lang="tr">Kandil Saati Eğlence</title>
   </programme>
   <programme start="20261227000000 +0300" stop="20261227030000 +0300" channel="turkcepop">
-    <title lang="tr">Tasavvufi Geceler Eğlence</title>
+    <title lang="tr">Unutulmaz 90'lar Eğlence</title>
   </programme>
   <programme start="20261227030000 +0300" stop="20261227060000 +0300" channel="turkcepop">
-    <title lang="tr">Tasavvufi Geceler Eğlence</title>
+    <title lang="tr">Unutulmaz 90'lar Eğlence</title>
   </programme>
   <programme start="20261227060000 +0300" stop="20261227090000 +0300" channel="turkcepop">
-    <title lang="tr">Kerahat Vakti Eğlence</title>
+    <title lang="tr">Günaydın 90'lar Eğlence</title>
   </programme>
   <programme start="20261227090000 +0300" stop="20261227120000 +0300" channel="turkcepop">
-    <title lang="tr">Tasavvufi Saatler Eğlence</title>
+    <title lang="tr">90'larda Kahve Zamanı Eğlence</title>
   </programme>
   <programme start="20261227120000 +0300" stop="20261227150000 +0300" channel="turkcepop">
-    <title lang="tr">Tasavvuf'ta Gün Ortası Eğlence</title>
+    <title lang="tr">90'larda Gün Ortası Eğlence</title>
   </programme>
   <programme start="20261227150000 +0300" stop="20261227180000 +0300" channel="turkcepop">
-    <title lang="tr">Dinleten Tasavvuf Eğlence</title>
+    <title lang="tr">90'larda Eğlence Eğlence</title>
   </programme>
   <programme start="20261227180000 +0300" stop="20261227210000 +0300" channel="turkcepop">
-    <title lang="tr">Huzurlu Saatler Eğlence</title>
+    <title lang="tr">90'larda Eve Dönüş Eğlence</title>
   </programme>
   <programme start="20261227210000 +0300" stop="20261228000000 +0300" channel="turkcepop">
-    <title lang="tr">Kandil Saati Eğlence</title>
+    <title lang="tr">İyi Geceler 90'lar Eğlence</title>
   </programme>
   <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="turkcepoptr">
     <title lang="tr">Eğlence Zamanı</title>
@@ -266776,28 +266728,28 @@
     <title lang="tr">Arabesk Akşamlar Eğlence</title>
   </programme>
   <programme start="20261227000000 +0300" stop="20261227030000 +0300" channel="turkceslow">
-    <title lang="tr">Arabesk Geceler Eğlence</title>
+    <title lang="tr">Eğlence Zamanı Eğlence</title>
   </programme>
   <programme start="20261227030000 +0300" stop="20261227060000 +0300" channel="turkceslow">
-    <title lang="tr">Arabesk Geceler Eğlence</title>
+    <title lang="tr">Pop'un Zirvesi Eğlence</title>
   </programme>
   <programme start="20261227060000 +0300" stop="20261227090000 +0300" channel="turkceslow">
-    <title lang="tr">Arabesk Sabahlar Eğlence</title>
+    <title lang="tr">Enerjik Gün Eğlence</title>
   </programme>
   <programme start="20261227090000 +0300" stop="20261227120000 +0300" channel="turkceslow">
-    <title lang="tr">Gün Arabeskle Başlar Eğlence</title>
+    <title lang="tr">Pop'un En'leri Eğlence</title>
   </programme>
   <programme start="20261227120000 +0300" stop="20261227150000 +0300" channel="turkceslow">
-    <title lang="tr">Arabesk Saatler Eğlence</title>
+    <title lang="tr">Pop Saati Eğlence</title>
   </programme>
   <programme start="20261227150000 +0300" stop="20261227180000 +0300" channel="turkceslow">
-    <title lang="tr">Arabesk'in En İyileri Eğlence</title>
+    <title lang="tr">Dünya Listeleri Eğlence</title>
   </programme>
   <programme start="20261227180000 +0300" stop="20261227210000 +0300" channel="turkceslow">
-    <title lang="tr">Arabesk'in Unutulmazları Eğlence</title>
+    <title lang="tr">Oturmak Yok Eğlence</title>
   </programme>
   <programme start="20261227210000 +0300" stop="20261228000000 +0300" channel="turkceslow">
-    <title lang="tr">Arabesk Akşamlar Eğlence</title>
+    <title lang="tr">Enerjik Gece Eğlence</title>
   </programme>
   <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="turkceslowtr">
     <title lang="tr">Romantik Geceler</title>
