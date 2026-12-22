@@ -409,7 +409,6 @@ TGRT EU.tr=tgrteutr
 TGRT HABER=tgrthaber
 TGRT Haber.tr=tgrthabertr
 TH Türk Haber=thturkhaber
-TH Türk Haber.tr=thturkhabertr
 Tinyteen=tinyteen
 Tinyteen.tr=tinyteentr
 tivibu SPOR 1.tr=tivibuspor1tr
