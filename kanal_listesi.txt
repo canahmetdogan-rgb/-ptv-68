@@ -1,390 +1,390 @@
-TOPLAM KANAL: 536 | TOPLAM PROGRAM: 88641
+TOPLAM KANAL: 536 | TOPLAM PROGRAM: 91517
 ==========================================================================================
    1 | 24 | tvg-id=24 | secilen=turksat (168 program) | tvplus:0, turksat:336, tivibu:164
    2 | 24.tr | tvg-id=24tr | secilen=openepg (84 program) | openepg:84
-   3 | 360 | tvg-id=360 | secilen=turksat (125 program) | turksat:125, tivibu:118
-   4 | 360.tr | tvg-id=360tr | secilen=openepg (39 program) | openepg:39
+   3 | 360 | tvg-id=360 | secilen=turksat (125 program) | turksat:125, tivibu:117
+   4 | 360.tr | tvg-id=360tr | secilen=openepg (40 program) | openepg:40
    5 | 90’ LAR | tvg-id=90lar | secilen=tivibu (32 program) | tivibu:32
    6 | A HABER | tvg-id=ahaber | secilen=turksat (189 program) | tvplus:0, turksat:378, tivibu:177
-   7 | A Haber.tr | tvg-id=ahabertr | secilen=openepg (53 program) | openepg:53
+   7 | A Haber.tr | tvg-id=ahabertr | secilen=openepg (50 program) | openepg:50
    8 | A NEWS | tvg-id=anews | secilen=turksat (582 program) | tvplus:0, turksat:582
    9 | A News.tr | tvg-id=anewstr | secilen=openepg (415 program) | openepg:415
   10 | a Para | tvg-id=apara | secilen=turksat (175 program) | turksat:175, tivibu:71
-  11 | A Para.tr | tvg-id=aparatr | secilen=openepg (138 program) | openepg:138
-  12 | A SPOR | tvg-id=aspor | secilen=turksat (93 program) | tvplus:0, turksat:184, tivibu:42
-  13 | A Spor.tr | tvg-id=asportr | secilen=openepg (30 program) | openepg:30
-  14 | A2 | tvg-id=a2 | secilen=turksat (85 program) | tvplus:0, turksat:170, tivibu:49
-  15 | A2.tr | tvg-id=a2tr | secilen=openepg (29 program) | openepg:29
-  16 | Agro TV.tr | tvg-id=agrotvtr | secilen=openepg (84 program) | openepg:84
+  11 | A Para.tr | tvg-id=aparatr | secilen=openepg (152 program) | openepg:152
+  12 | A SPOR | tvg-id=aspor | secilen=turksat (93 program) | tvplus:0, turksat:184, tivibu:57
+  13 | A Spor.tr | tvg-id=asportr | secilen=openepg (31 program) | openepg:31
+  14 | A2 | tvg-id=a2 | secilen=turksat (85 program) | tvplus:0, turksat:170, tivibu:58
+  15 | A2.tr | tvg-id=a2tr | secilen=openepg (28 program) | openepg:28
+  16 | Agro TV.tr | tvg-id=agrotvtr | secilen=openepg (104 program) | openepg:104
   17 | Akit | tvg-id=akit | secilen=turksat (99 program) | turksat:99
-  18 | Akit.tr | tvg-id=akittr | secilen=openepg (65 program) | openepg:65
-  19 | AKİT TV | tvg-id=akittv | secilen=tivibu (47 program) | tivibu:49
+  18 | Akit.tr | tvg-id=akittr | secilen=openepg (76 program) | openepg:76
+  19 | AKİT TV | tvg-id=akittv | secilen=tivibu (55 program) | tivibu:57
   20 | Al Jazeera (Arapça) | tvg-id=aljazeeraarapca | secilen=turksat (266 program) | turksat:266
   21 | Al Jazeera (İngilizce) | tvg-id=aljazeeraingilizce | secilen=turksat (259 program) | turksat:259
-  22 | AL JAZEERA ARABIC.tr | tvg-id=aljazeeraarabictr | secilen=openepg (182 program) | openepg:182
-  23 | AL JAZEERA CHANNEL.tr | tvg-id=aljazeerachanneltr | secilen=openepg (90 program) | openepg:90
-  24 | AL JAZEERA ENGLISH.tr | tvg-id=aljazeeraenglishtr | secilen=openepg (186 program) | openepg:186
+  22 | AL JAZEERA ARABIC.tr | tvg-id=aljazeeraarabictr | secilen=openepg (217 program) | openepg:217
+  23 | AL JAZEERA CHANNEL.tr | tvg-id=aljazeerachanneltr | secilen=openepg (88 program) | openepg:88
+  24 | AL JAZEERA ENGLISH.tr | tvg-id=aljazeeraenglishtr | secilen=openepg (224 program) | openepg:224
   25 | AL JAZEERA INTERNATIONAL.tr | tvg-id=aljazeerainternationaltr | secilen=openepg (37 program) | openepg:37
   26 | AL JAZEERA NOW.tr | tvg-id=aljazeeranowtr | secilen=openepg (21 program) | openepg:21
-  27 | Al Jazeera.tr | tvg-id=aljazeeratr | secilen=openepg (99 program) | openepg:99
+  27 | Al Jazeera.tr | tvg-id=aljazeeratr | secilen=openepg (98 program) | openepg:98
   28 | Al Quran Al Kareem | tvg-id=alquranalkareem | secilen=turksat (49 program) | turksat:49
-  29 | Al Quran Al Kareem.tr | tvg-id=alquranalkareemtr | secilen=openepg (113 program) | openepg:113
+  29 | Al Quran Al Kareem.tr | tvg-id=alquranalkareemtr | secilen=openepg (135 program) | openepg:135
   30 | AL SUNNAH | tvg-id=alsunnah | secilen=tivibu (24 program) | tivibu:24
   31 | Al Sunnah Al Nabawiya | tvg-id=alsunnahalnabawiya | secilen=turksat (49 program) | turksat:49
-  32 | Al Sunnah Al Nabawiya.tr | tvg-id=alsunnahalnabawiyatr | secilen=openepg (40 program) | openepg:40
+  32 | Al Sunnah Al Nabawiya.tr | tvg-id=alsunnahalnabawiyatr | secilen=openepg (48 program) | openepg:48
   33 | ALEM FM.tr | tvg-id=alemfmtr | secilen=openepg (19 program) | openepg:19
   34 | ARABESK | tvg-id=arabesk | secilen=tivibu (32 program) | tivibu:32
   35 | Arabesk Sabahlar.tr | tvg-id=arabesksabahlartr | secilen=openepg (21 program) | openepg:21
   36 | Arirang | tvg-id=arirang | secilen=turksat (348 program) | turksat:348
-  37 | Arirang.tr | tvg-id=arirangtr | secilen=openepg (140 program) | openepg:140
+  37 | Arirang.tr | tvg-id=arirangtr | secilen=openepg (131 program) | openepg:131
   38 | AS | tvg-id=as | secilen=turksat (42 program) | turksat:42
   39 | AS TV | tvg-id=astv | secilen=tivibu (54 program) | tivibu:54
-  40 | AS.tr | tvg-id=astr | secilen=openepg (13 program) | openepg:13
-  41 | ATV | tvg-id=atv | secilen=turksat (80 program) | tvplus:0, turksat:160, tivibu:58
+  40 | AS.tr | tvg-id=astr | secilen=openepg (12 program) | openepg:12
+  41 | ATV | tvg-id=atv | secilen=turksat (80 program) | tvplus:0, turksat:160, tivibu:59
   42 | atv.tr | tvg-id=atvtr | secilen=openepg (35 program) | openepg:35
   43 | Az TV | tvg-id=aztv | secilen=turksat (143 program) | turksat:143
-  44 | Az TV.tr | tvg-id=aztvtr | secilen=openepg (48 program) | openepg:48
+  44 | Az TV.tr | tvg-id=aztvtr | secilen=openepg (55 program) | openepg:55
   45 | Azoomee | tvg-id=azoomee | secilen=turksat (1020 program) | turksat:1020
-  46 | Azoomee.tr | tvg-id=azoomeetr | secilen=openepg (696 program) | openepg:696
-  47 | Baby TV.tr | tvg-id=babytvtr | secilen=openepg (916 program) | openepg:916
+  46 | Azoomee.tr | tvg-id=azoomeetr | secilen=openepg (841 program) | openepg:841
+  47 | Baby TV.tr | tvg-id=babytvtr | secilen=openepg (898 program) | openepg:898
   48 | BabyTV | tvg-id=babytv | secilen=turksat (2548 program) | turksat:2548, tivibu:732
-  49 | Bad Altitude.tr | tvg-id=badaltitudetr | secilen=openepg (136 program) | openepg:136
+  49 | Bad Altitude.tr | tvg-id=badaltitudetr | secilen=openepg (112 program) | openepg:112
   50 | BBC EARTH | tvg-id=bbcearth | secilen=tivibu (87 program) | tivibu:88
-  51 | BBC Earth.tr | tvg-id=bbcearthtr | secilen=openepg (24 program) | openepg:24
+  51 | BBC Earth.tr | tvg-id=bbcearthtr | secilen=openepg (23 program) | openepg:23
   52 | BBC FIRST | tvg-id=bbcfirst | secilen=tivibu (200 program) | tivibu:206
-  53 | BBC FIRST.tr | tvg-id=bbcfirsttr | secilen=openepg (30 program) | openepg:30
-  54 | BBC News.tr | tvg-id=bbcnewstr | secilen=openepg (111 program) | openepg:111
-  55 | BBC World News.tr | tvg-id=bbcworldnewstr | secilen=openepg (233 program) | openepg:233
-  56 | beIN GURME.tr | tvg-id=beingurmetr | secilen=openepg (345 program) | openepg:345
-  57 | beIN HAndE.tr | tvg-id=beinhandetr | secilen=openepg (113 program) | openepg:113
-  58 | beIN İZ.tr | tvg-id=beiniztr | secilen=openepg (381 program) | openepg:381
-  59 | beIN MOVIES PREMIERE.tr | tvg-id=beinmoviespremieretr | secilen=openepg (97 program) | openepg:97
-  60 | beIN MOVIES STARS.tr | tvg-id=beinmoviesstarstr | secilen=openepg (58 program) | openepg:58
-  61 | beIN MOVIES TURK.tr | tvg-id=beinmoviesturktr | secilen=openepg (123 program) | openepg:123
-  62 | beIN SERIES 1.tr | tvg-id=beinseries1tr | secilen=openepg (113 program) | openepg:113
-  63 | beIN SERIES 2.tr | tvg-id=beinseries2tr | secilen=openepg (144 program) | openepg:144
-  64 | beIN SPORTS 1.tr | tvg-id=beinsports1tr | secilen=openepg (76 program) | openepg:76
+  53 | BBC FIRST.tr | tvg-id=bbcfirsttr | secilen=openepg (29 program) | openepg:29
+  54 | BBC News.tr | tvg-id=bbcnewstr | secilen=openepg (107 program) | openepg:107
+  55 | BBC World News.tr | tvg-id=bbcworldnewstr | secilen=openepg (271 program) | openepg:271
+  56 | beIN GURME.tr | tvg-id=beingurmetr | secilen=openepg (413 program) | openepg:413
+  57 | beIN HAndE.tr | tvg-id=beinhandetr | secilen=openepg (111 program) | openepg:111
+  58 | beIN İZ.tr | tvg-id=beiniztr | secilen=openepg (454 program) | openepg:454
+  59 | beIN MOVIES PREMIERE.tr | tvg-id=beinmoviespremieretr | secilen=openepg (118 program) | openepg:118
+  60 | beIN MOVIES STARS.tr | tvg-id=beinmoviesstarstr | secilen=openepg (57 program) | openepg:57
+  61 | beIN MOVIES TURK.tr | tvg-id=beinmoviesturktr | secilen=openepg (150 program) | openepg:150
+  62 | beIN SERIES 1.tr | tvg-id=beinseries1tr | secilen=openepg (111 program) | openepg:111
+  63 | beIN SERIES 2.tr | tvg-id=beinseries2tr | secilen=openepg (145 program) | openepg:145
+  64 | beIN SPORTS 1.tr | tvg-id=beinsports1tr | secilen=openepg (87 program) | openepg:87
   65 | beIN SPORTS 2.tr | tvg-id=beinsports2tr | secilen=openepg (40 program) | openepg:40
   66 | beIN SPORTS 3.tr | tvg-id=beinsports3tr | secilen=openepg (50 program) | openepg:50
   67 | beIN SPORTS 4.tr | tvg-id=beinsports4tr | secilen=openepg (48 program) | openepg:48
-  68 | beIN SPORTS 5.tr | tvg-id=beinsports5tr | secilen=openepg (83 program) | openepg:83
+  68 | beIN SPORTS 5.tr | tvg-id=beinsports5tr | secilen=openepg (95 program) | openepg:95
   69 | beIN SPORTS HABER | tvg-id=beinsportshaber | secilen=turksat (176 program) | turksat:176
   70 | beIN SPORTS HABER.tr | tvg-id=beinsportshabertr | secilen=openepg (78 program) | openepg:78
-  71 | beIN SPORTS INT.tr | tvg-id=beinsportsinttr | secilen=openepg (87 program) | openepg:87
+  71 | beIN SPORTS INT.tr | tvg-id=beinsportsinttr | secilen=openepg (100 program) | openepg:100
   72 | beIN SPORTS MAX 1.tr | tvg-id=beinsportsmax1tr | secilen=openepg (29 program) | openepg:29
   73 | beIN SPORTS MAX 2.tr | tvg-id=beinsportsmax2tr | secilen=openepg (30 program) | openepg:30
-  74 | beIN.tr | tvg-id=beintr | secilen=openepg (68 program) | openepg:68
+  74 | beIN.tr | tvg-id=beintr | secilen=openepg (66 program) | openepg:66
   75 | Bengü Türk TV | tvg-id=benguturktv | secilen=turksat (97 program) | turksat:97
   76 | BENGÜ TÜRK.tr | tvg-id=benguturktr | secilen=openepg (43 program) | openepg:43
-  77 | Beyaz TV | tvg-id=beyaztv | secilen=turksat (106 program) | turksat:106, tivibu:75
-  78 | Beyaz TV.tr | tvg-id=beyaztvtr | secilen=openepg (60 program) | openepg:60
-  79 | BEYKENT TV.tr | tvg-id=beykenttvtr | secilen=openepg (117 program) | openepg:117
-  80 | Bi Kanal.tr | tvg-id=bikanaltr | secilen=openepg (58 program) | openepg:58
+  77 | Beyaz TV | tvg-id=beyaztv | secilen=turksat (106 program) | turksat:106, tivibu:77
+  78 | Beyaz TV.tr | tvg-id=beyaztvtr | secilen=openepg (74 program) | openepg:74
+  79 | BEYKENT TV.tr | tvg-id=beykenttvtr | secilen=openepg (114 program) | openepg:114
+  80 | Bi Kanal.tr | tvg-id=bikanaltr | secilen=openepg (54 program) | openepg:54
   81 | Bir TV | tvg-id=birtv | secilen=turksat (357 program) | turksat:357
-  82 | Bir TV.tr | tvg-id=birtvtr | secilen=openepg (138 program) | openepg:138
-  83 | BİZİM EV TV.tr | tvg-id=bizimevtvtr | secilen=openepg (258 program) | openepg:258
-  84 | BLIPPI & FRIENDS | tvg-id=blippifriends | secilen=tivibu (111 program) | tivibu:113
+  82 | Bir TV.tr | tvg-id=birtvtr | secilen=openepg (126 program) | openepg:126
+  83 | BİZİM EV TV.tr | tvg-id=bizimevtvtr | secilen=openepg (306 program) | openepg:306
+  84 | BLIPPI & FRIENDS | tvg-id=blippifriends | secilen=tivibu (166 program) | tivibu:168
   85 | Bloomberg | tvg-id=bloomberg | secilen=turksat (198 program) | turksat:198
   86 | BLOOMBERG HT | tvg-id=bloomberght | secilen=turksat (211 program) | tvplus:0, turksat:422, tivibu:165
-  87 | Bloomberg HT.tr | tvg-id=bloomberghttr | secilen=openepg (66 program) | openepg:66
-  88 | Bloomberg New Economy: Thriving in an Age of Extremes.tr | tvg-id=bloombergneweconomythrivinginanageofextremestr | secilen=openepg (105 program) | openepg:105
-  89 | BLOOMBERG TV.tr | tvg-id=bloombergtvtr | secilen=openepg (50 program) | openepg:50
+  87 | Bloomberg HT.tr | tvg-id=bloomberghttr | secilen=openepg (62 program) | openepg:62
+  88 | Bloomberg New Economy: Thriving in an Age of Extremes.tr | tvg-id=bloombergneweconomythrivinginanageofextremestr | secilen=openepg (106 program) | openepg:106
+  89 | BLOOMBERG TV.tr | tvg-id=bloombergtvtr | secilen=openepg (66 program) | openepg:66
   90 | Blues'lu Sabahlar.tr | tvg-id=blueslusabahlartr | secilen=openepg (21 program) | openepg:21
   91 | Brt 1 | tvg-id=brt1 | secilen=turksat (173 program) | turksat:173
-  92 | Brt 1.tr | tvg-id=brt1tr | secilen=openepg (105 program) | openepg:105
-  93 | BRT 2.tr | tvg-id=brt2tr | secilen=openepg (116 program) | openepg:116
+  92 | Brt 1.tr | tvg-id=brt1tr | secilen=openepg (129 program) | openepg:129
+  93 | BRT 2.tr | tvg-id=brt2tr | secilen=openepg (130 program) | openepg:130
   94 | Bursa, TVON6 | tvg-id=bursatvon6 | secilen=turksat (266 program) | turksat:266
-  95 | Bursa, TVON6.tr | tvg-id=bursatvon6tr | secilen=openepg (98 program) | openepg:98
-  96 | Cartoon Network | tvg-id=cartoonnetwork | secilen=turksat (639 program) | turksat:639, tivibu:200
-  97 | Cartoon Network.tr | tvg-id=cartoonnetworktr | secilen=openepg (165 program) | openepg:165
-  98 | CARTOONITO | tvg-id=cartoonito | secilen=tivibu (326 program) | tivibu:327
-  99 | Cartoonito.tr | tvg-id=cartoonitotr | secilen=openepg (321 program) | openepg:321
- 100 | CBeebies.tr | tvg-id=cbeebiestr | secilen=openepg (159 program) | openepg:159
+  95 | Bursa, TVON6.tr | tvg-id=bursatvon6tr | secilen=openepg (96 program) | openepg:96
+  96 | Cartoon Network | tvg-id=cartoonnetwork | secilen=turksat (639 program) | turksat:639, tivibu:268
+  97 | Cartoon Network.tr | tvg-id=cartoonnetworktr | secilen=openepg (159 program) | openepg:159
+  98 | CARTOONITO | tvg-id=cartoonito | secilen=tivibu (414 program) | tivibu:416
+  99 | Cartoonito.tr | tvg-id=cartoonitotr | secilen=openepg (307 program) | openepg:307
+ 100 | CBeebies.tr | tvg-id=cbeebiestr | secilen=openepg (340 program) | openepg:340
  101 | Cctv 4 | tvg-id=cctv4 | secilen=turksat (271 program) | turksat:271
- 102 | Cctv 4.tr | tvg-id=cctv4tr | secilen=openepg (107 program) | openepg:107
+ 102 | Cctv 4.tr | tvg-id=cctv4tr | secilen=openepg (101 program) | openepg:101
  103 | CGTN | tvg-id=cgtn | secilen=turksat (309 program) | turksat:309
  104 | CGTN Documentary | tvg-id=cgtndocumentary | secilen=turksat (228 program) | turksat:228
- 105 | CGTN Documentary.tr | tvg-id=cgtndocumentarytr | secilen=openepg (95 program) | openepg:95
+ 105 | CGTN Documentary.tr | tvg-id=cgtndocumentarytr | secilen=openepg (86 program) | openepg:86
  106 | CGTN.tr | tvg-id=cgtntr | secilen=openepg (113 program) | openepg:113
  107 | Classical Harmony | tvg-id=classicalharmony | secilen=turksat (2964 program) | turksat:2964
- 108 | Classical Harmony.tr | tvg-id=classicalharmonytr | secilen=openepg (1215 program) | openepg:1215
- 109 | CNBC-e | tvg-id=cnbce | secilen=turksat (217 program) | turksat:217, tivibu:88
- 110 | CNBC-e.tr | tvg-id=cnbcetr | secilen=openepg (173 program) | openepg:173
+ 108 | Classical Harmony.tr | tvg-id=classicalharmonytr | secilen=openepg (1147 program) | openepg:1147
+ 109 | CNBC-e | tvg-id=cnbce | secilen=turksat (217 program) | turksat:217, tivibu:89
+ 110 | CNBC-e.tr | tvg-id=cnbcetr | secilen=openepg (203 program) | openepg:203
  111 | CNBC.tr | tvg-id=cnbctr | secilen=openepg (43 program) | openepg:43
  112 | CNN International | tvg-id=cnninternational | secilen=turksat (150 program) | turksat:150
- 113 | CNN International.tr | tvg-id=cnninternationaltr | secilen=openepg (48 program) | openepg:48
+ 113 | CNN International.tr | tvg-id=cnninternationaltr | secilen=openepg (45 program) | openepg:45
  114 | CNN TÜRK | tvg-id=cnnturk | secilen=tivibu (197 program) | tvplus:0, turksat:78, tivibu:200
- 115 | CNN Türk.tr | tvg-id=cnnturktr | secilen=openepg (127 program) | openepg:127
+ 115 | CNN Türk.tr | tvg-id=cnnturktr | secilen=openepg (114 program) | openepg:114
  116 | COP31.tr | tvg-id=cop31tr | secilen=openepg (28 program) | openepg:28
  117 | Cosmo EN | tvg-id=cosmoen | secilen=tivibu (375 program) | turksat:321, tivibu:569
- 118 | Cosmo EN.tr | tvg-id=cosmoentr | secilen=openepg (231 program) | openepg:231
+ 118 | Cosmo EN.tr | tvg-id=cosmoentr | secilen=openepg (275 program) | openepg:275
  119 | COSMO SPORTS | tvg-id=cosmosports | secilen=turksat (234 program) | turksat:234, tivibu:66
- 120 | Cosmo Sports.tr | tvg-id=cosmosportstr | secilen=openepg (161 program) | openepg:161
+ 120 | Cosmo Sports.tr | tvg-id=cosmosportstr | secilen=openepg (184 program) | openepg:184
  121 | Da Vinci | tvg-id=davinci | secilen=turksat (756 program) | turksat:756, tivibu:227
- 122 | Da Vinci Learning.tr | tvg-id=davincilearningtr | secilen=openepg (246 program) | openepg:246
- 123 | Da Vinci.tr | tvg-id=davincitr | secilen=openepg (528 program) | openepg:528
- 124 | DEUTSCHE WELLE | tvg-id=deutschewelle | secilen=tivibu (158 program) | tivibu:158
- 125 | DEUTSCHE WELLE ENGLISH.tr | tvg-id=deutschewelleenglishtr | secilen=openepg (360 program) | openepg:360
- 126 | DEUTSCHE WELLE.tr | tvg-id=deutschewelletr | secilen=openepg (74 program) | openepg:74
- 127 | DISCOVERY CHANNEL | tvg-id=discoverychannel | secilen=turksat (273 program) | tvplus:0, turksat:273, tivibu:146
- 128 | DISCOVERY CHANNEL.tr | tvg-id=discoverychanneltr | secilen=openepg (93 program) | openepg:93
- 129 | Discovery ID.tr | tvg-id=discoveryidtr | secilen=openepg (117 program) | openepg:117
- 130 | DISNEY CHANNEL.tr | tvg-id=disneychanneltr | secilen=openepg (239 program) | openepg:239
- 131 | Disney Junior | tvg-id=disneyjunior | secilen=turksat (668 program) | turksat:668, tivibu:279
- 132 | Disney Junior.tr | tvg-id=disneyjuniortr | secilen=openepg (238 program) | openepg:238
- 133 | Diyanet TV | tvg-id=diyanettv | secilen=turksat (271 program) | turksat:271, tivibu:127
- 134 | Diyanet TV.tr | tvg-id=diyanettvtr | secilen=openepg (194 program) | openepg:194
+ 122 | Da Vinci Learning.tr | tvg-id=davincilearningtr | secilen=openepg (242 program) | openepg:242
+ 123 | Da Vinci.tr | tvg-id=davincitr | secilen=openepg (631 program) | openepg:631
+ 124 | DEUTSCHE WELLE | tvg-id=deutschewelle | secilen=tivibu (157 program) | tivibu:157
+ 125 | DEUTSCHE WELLE ENGLISH.tr | tvg-id=deutschewelleenglishtr | secilen=openepg (427 program) | openepg:427
+ 126 | DEUTSCHE WELLE.tr | tvg-id=deutschewelletr | secilen=openepg (75 program) | openepg:75
+ 127 | DISCOVERY CHANNEL | tvg-id=discoverychannel | secilen=turksat (273 program) | tvplus:0, turksat:273, tivibu:151
+ 128 | DISCOVERY CHANNEL.tr | tvg-id=discoverychanneltr | secilen=openepg (94 program) | openepg:94
+ 129 | Discovery ID.tr | tvg-id=discoveryidtr | secilen=openepg (136 program) | openepg:136
+ 130 | DISNEY CHANNEL.tr | tvg-id=disneychanneltr | secilen=openepg (217 program) | openepg:217
+ 131 | Disney Junior | tvg-id=disneyjunior | secilen=turksat (668 program) | turksat:668, tivibu:396
+ 132 | Disney Junior.tr | tvg-id=disneyjuniortr | secilen=openepg (217 program) | openepg:217
+ 133 | Diyanet TV | tvg-id=diyanettv | secilen=turksat (271 program) | turksat:271, tivibu:128
+ 134 | Diyanet TV.tr | tvg-id=diyanettvtr | secilen=openepg (213 program) | openepg:213
  135 | DiziSmart Max.tr | tvg-id=dizismartmaxtr | secilen=openepg (41 program) | openepg:41
  136 | DİNİ MUSİKİ | tvg-id=dinimusiki | secilen=tivibu (32 program) | tivibu:32
- 137 | DİNİ MUSİKİ.tr | tvg-id=dinimusikitr | secilen=openepg (40 program) | openepg:40
+ 137 | DİNİ MUSİKİ.tr | tvg-id=dinimusikitr | secilen=openepg (48 program) | openepg:48
  138 | DMAX | tvg-id=dmax | secilen=turksat (229 program) | tvplus:0, turksat:458, tivibu:335
- 139 | DMAX.tr | tvg-id=dmaxtr | secilen=openepg (87 program) | openepg:87
- 140 | Docu Screen.tr | tvg-id=docuscreentr | secilen=openepg (203 program) | openepg:203
- 141 | DOCUBOX.tr | tvg-id=docuboxtr | secilen=openepg (100 program) | openepg:100
+ 139 | DMAX.tr | tvg-id=dmaxtr | secilen=openepg (83 program) | openepg:83
+ 140 | Docu Screen.tr | tvg-id=docuscreentr | secilen=openepg (230 program) | openepg:230
+ 141 | DOCUBOX.tr | tvg-id=docuboxtr | secilen=openepg (96 program) | openepg:96
  142 | DocuSCREEN | tvg-id=docuscreen | secilen=turksat (287 program) | turksat:287
- 143 | DOST TV.tr | tvg-id=dosttvtr | secilen=openepg (31 program) | openepg:31
- 144 | Dream TV.tr | tvg-id=dreamtvtr | secilen=openepg (14 program) | openepg:14
+ 143 | DOST TV.tr | tvg-id=dosttvtr | secilen=openepg (30 program) | openepg:30
+ 144 | Dream TV.tr | tvg-id=dreamtvtr | secilen=openepg (13 program) | openepg:13
  145 | DREAM TÜRK | tvg-id=dreamturk | secilen=turksat (86 program) | tvplus:0, turksat:86
  146 | DREAM TÜRK TV | tvg-id=dreamturktv | secilen=tivibu (93 program) | tivibu:95
  147 | DREAM TÜRK TV.tr | tvg-id=dreamturktvtr | secilen=openepg (11 program) | openepg:11
- 148 | Dream Türk.tr | tvg-id=dreamturktr | secilen=openepg (43 program) | openepg:43
+ 148 | Dream Türk.tr | tvg-id=dreamturktr | secilen=openepg (58 program) | openepg:58
  149 | Duck TV | tvg-id=ducktv | secilen=turksat (3835 program) | turksat:3835
- 150 | Duck TV.tr | tvg-id=ducktvtr | secilen=openepg (1271 program) | openepg:1271
+ 150 | Duck TV.tr | tvg-id=ducktvtr | secilen=openepg (1248 program) | openepg:1248
  151 | Dw Tv (İngilizce) | tvg-id=dwtvingilizce | secilen=turksat (525 program) | turksat:525
- 152 | Dw Tv.tr | tvg-id=dwtvtr | secilen=openepg (196 program) | openepg:196
+ 152 | Dw Tv.tr | tvg-id=dwtvtr | secilen=openepg (191 program) | openepg:191
  153 | Ekol Sports | tvg-id=ekolsports | secilen=turksat (42 program) | turksat:42
  154 | Ekol Sports.tr | tvg-id=ekolsportstr | secilen=openepg (15 program) | openepg:15
  155 | Ekol TV | tvg-id=ekoltv | secilen=turksat (42 program) | turksat:42
- 156 | Ekol TV.tr | tvg-id=ekoltvtr | secilen=openepg (25 program) | openepg:25
+ 156 | Ekol TV.tr | tvg-id=ekoltvtr | secilen=openepg (30 program) | openepg:30
  157 | EKOTÜRK | tvg-id=ekoturk | secilen=turksat (212 program) | tvplus:0, turksat:212
- 158 | EKOTÜRK TV.tr | tvg-id=ekoturktvtr | secilen=openepg (62 program) | openepg:62
- 159 | Ekotürk.tr | tvg-id=ekoturktr | secilen=openepg (60 program) | openepg:60
- 160 | EM TV.tr | tvg-id=emtvtr | secilen=openepg (58 program) | openepg:58
+ 158 | EKOTÜRK TV.tr | tvg-id=ekoturktvtr | secilen=openepg (54 program) | openepg:54
+ 159 | Ekotürk.tr | tvg-id=ekoturktr | secilen=openepg (55 program) | openepg:55
+ 160 | EM TV.tr | tvg-id=emtvtr | secilen=openepg (54 program) | openepg:54
  161 | English Club TV | tvg-id=englishclubtv | secilen=turksat (1181 program) | turksat:1181
- 162 | English Club TV.tr | tvg-id=englishclubtvtr | secilen=openepg (803 program) | openepg:803
+ 162 | English Club TV.tr | tvg-id=englishclubtvtr | secilen=openepg (960 program) | openepg:960
  163 | Epic Drama | tvg-id=epicdrama | secilen=turksat (177 program) | turksat:177, tivibu:80
- 164 | Epic Drama.tr | tvg-id=epicdramatr | secilen=openepg (67 program) | openepg:67
- 165 | Euro D.tr | tvg-id=eurodtr | secilen=openepg (44 program) | openepg:44
- 166 | EURONEWS.tr | tvg-id=euronewstr | secilen=openepg (460 program) | openepg:460
- 167 | Eurosport 1 | tvg-id=eurosport1 | secilen=turksat (145 program) | turksat:145, tivibu:100
+ 164 | Epic Drama.tr | tvg-id=epicdramatr | secilen=openepg (64 program) | openepg:64
+ 165 | Euro D.tr | tvg-id=eurodtr | secilen=openepg (40 program) | openepg:40
+ 166 | EURONEWS.tr | tvg-id=euronewstr | secilen=openepg (560 program) | openepg:560
+ 167 | Eurosport 1 | tvg-id=eurosport1 | secilen=turksat (145 program) | turksat:145, tivibu:91
  168 | Eurosport 1.tr | tvg-id=eurosport1tr | secilen=openepg (72 program) | openepg:72
- 169 | Eurosport 2 | tvg-id=eurosport2 | secilen=turksat (129 program) | turksat:129, tivibu:105
- 170 | EUROSPORT 2 TR.tr | tvg-id=eurosport2trtr | secilen=openepg (39 program) | openepg:39
+ 169 | Eurosport 2 | tvg-id=eurosport2 | secilen=turksat (129 program) | turksat:129, tivibu:115
+ 170 | EUROSPORT 2 TR.tr | tvg-id=eurosport2trtr | secilen=openepg (49 program) | openepg:49
  171 | Eurosport 2.tr | tvg-id=eurosport2tr | secilen=openepg (58 program) | openepg:58
- 172 | Fashion TV.tr | tvg-id=fashiontvtr | secilen=openepg (236 program) | openepg:236
+ 172 | Fashion TV.tr | tvg-id=fashiontvtr | secilen=openepg (272 program) | openepg:272
  173 | FAST AND FUN.tr | tvg-id=fastandfuntr | secilen=openepg (15 program) | openepg:15
- 174 | FB TV | tvg-id=fbtv | secilen=turksat (220 program) | turksat:220, tivibu:106
- 175 | FB TV.tr | tvg-id=fbtvtr | secilen=openepg (142 program) | openepg:142
- 176 | FIGHT NETWORK | tvg-id=fightnetwork | secilen=tivibu (48 program) | tivibu:48
+ 174 | FB TV | tvg-id=fbtv | secilen=turksat (220 program) | turksat:220, tivibu:130
+ 175 | FB TV.tr | tvg-id=fbtvtr | secilen=openepg (165 program) | openepg:165
+ 176 | FIGHT NETWORK | tvg-id=fightnetwork | secilen=tivibu (57 program) | tivibu:57
  177 | FIGHT NETWORK.tr | tvg-id=fightnetworktr | secilen=openepg (16 program) | openepg:16
- 178 | FIGHTBOX.tr | tvg-id=fightboxtr | secilen=openepg (64 program) | openepg:64
+ 178 | FIGHTBOX.tr | tvg-id=fightboxtr | secilen=openepg (63 program) | openepg:63
  179 | Film Screen.tr | tvg-id=filmscreentr | secilen=openepg (35 program) | openepg:35
  180 | FILMBOX.tr | tvg-id=filmboxtr | secilen=openepg (28 program) | openepg:28
  181 | FILMSCREEN | tvg-id=filmscreen | secilen=turksat (106 program) | turksat:106
  182 | FILMSCREEN INTERNATIONAL | tvg-id=filmscreeninternational | secilen=tivibu (31 program) | tivibu:32
- 183 | FilmScreen International.tr | tvg-id=filmscreeninternationaltr | secilen=openepg (69 program) | openepg:69
+ 183 | FilmScreen International.tr | tvg-id=filmscreeninternationaltr | secilen=openepg (80 program) | openepg:80
  184 | FİLM MÜZİKLERİ.tr | tvg-id=filmmuzikleritr | secilen=openepg (28 program) | openepg:28
  185 | Flash Haber | tvg-id=flashhaber | secilen=turksat (697 program) | turksat:697
- 186 | Flash Haber.tr | tvg-id=flashhabertr | secilen=openepg (491 program) | openepg:491
- 187 | Flash Tv.tr | tvg-id=flashtvtr | secilen=openepg (491 program) | openepg:491
- 188 | FM TV.tr | tvg-id=fmtvtr | secilen=openepg (22 program) | openepg:22
- 189 | FOX LIFE.tr | tvg-id=foxlifetr | secilen=openepg (76 program) | openepg:76
+ 186 | Flash Haber.tr | tvg-id=flashhabertr | secilen=openepg (587 program) | openepg:587
+ 187 | Flash Tv.tr | tvg-id=flashtvtr | secilen=openepg (571 program) | openepg:571
+ 188 | FM TV.tr | tvg-id=fmtvtr | secilen=openepg (29 program) | openepg:29
+ 189 | FOX LIFE.tr | tvg-id=foxlifetr | secilen=openepg (75 program) | openepg:75
  190 | FOX SPORTS.tr | tvg-id=foxsportstr | secilen=openepg (113 program) | openepg:113
  191 | FRANCE 24 | tvg-id=france24 | secilen=tivibu (193 program) | tivibu:193
  192 | France 24 (Fransızca) | tvg-id=france24fransizca | secilen=turksat (659 program) | turksat:659
  193 | France 24 (İngilizce) | tvg-id=france24ingilizce | secilen=turksat (752 program) | turksat:752
- 194 | FRANCE 24 ARABIC.tr | tvg-id=france24arabictr | secilen=openepg (436 program) | openepg:436
- 195 | France 24 English.tr | tvg-id=france24englishtr | secilen=openepg (472 program) | openepg:472
- 196 | France 24.tr | tvg-id=france24tr | secilen=openepg (218 program) | openepg:218
+ 194 | FRANCE 24 ARABIC.tr | tvg-id=france24arabictr | secilen=openepg (518 program) | openepg:518
+ 195 | France 24 English.tr | tvg-id=france24englishtr | secilen=openepg (566 program) | openepg:566
+ 196 | France 24.tr | tvg-id=france24tr | secilen=openepg (209 program) | openepg:209
  197 | Freedom | tvg-id=freedom | secilen=turksat (348 program) | turksat:348
- 198 | Freedom.tr | tvg-id=freedomtr | secilen=openepg (143 program) | openepg:143
- 199 | FX | tvg-id=fx | secilen=turksat (242 program) | turksat:242, tivibu:166
+ 198 | Freedom.tr | tvg-id=freedomtr | secilen=openepg (135 program) | openepg:135
+ 199 | FX | tvg-id=fx | secilen=turksat (242 program) | turksat:242, tivibu:167
  200 | FX.tr | tvg-id=fxtr | secilen=openepg (141 program) | openepg:141
  201 | GZT | tvg-id=gzt | secilen=turksat (344 program) | turksat:344
- 202 | GZT TV.tr | tvg-id=gzttvtr | secilen=openepg (246 program) | openepg:246
+ 202 | GZT TV.tr | tvg-id=gzttvtr | secilen=openepg (273 program) | openepg:273
  203 | Günaydın 90'lar.tr | tvg-id=gunaydin90lartr | secilen=openepg (21 program) | openepg:21
  204 | Haber Global | tvg-id=haberglobal | secilen=turksat (84 program) | turksat:168, tivibu:44
- 205 | HABER GLOBAL.tr | tvg-id=haberglobaltr | secilen=openepg (67 program) | openepg:67
+ 205 | HABER GLOBAL.tr | tvg-id=haberglobaltr | secilen=openepg (75 program) | openepg:75
  206 | HABERTÜRK | tvg-id=haberturk | secilen=tivibu (125 program) | tvplus:0, tivibu:127
  207 | HABERTÜRK TV | tvg-id=haberturktv | secilen=turksat (141 program) | turksat:282
- 208 | HABERTÜRK TV.tr | tvg-id=haberturktvtr | secilen=openepg (54 program) | openepg:54
- 209 | HABİTAT TV | tvg-id=habitattv | secilen=tivibu (197 program) | tivibu:197
- 210 | HABİTAT TV.tr | tvg-id=habitattvtr | secilen=openepg (57 program) | openepg:57
+ 208 | HABERTÜRK TV.tr | tvg-id=haberturktvtr | secilen=openepg (55 program) | openepg:55
+ 209 | HABİTAT TV | tvg-id=habitattv | secilen=tivibu (158 program) | tivibu:158
+ 210 | HABİTAT TV.tr | tvg-id=habitattvtr | secilen=openepg (62 program) | openepg:62
  211 | HALK TV | tvg-id=halktv | secilen=turksat (63 program) | tvplus:0, turksat:63
- 212 | Halk TV.tr | tvg-id=halktvtr | secilen=openepg (45 program) | openepg:45
+ 212 | Halk TV.tr | tvg-id=halktvtr | secilen=openepg (54 program) | openepg:54
  213 | Hayat 2 | tvg-id=hayat2 | secilen=turksat (228 program) | turksat:228
- 214 | Hayat 2.tr | tvg-id=hayat2tr | secilen=openepg (79 program) | openepg:79
- 215 | HAYAT PLUS.tr | tvg-id=hayatplustr | secilen=openepg (72 program) | openepg:72
- 216 | HT SPOR HD | tvg-id=htspor | secilen=turksat (338 program) | turksat:338, tivibu:117
- 217 | HT Spor.tr | tvg-id=htsportr | secilen=openepg (231 program) | openepg:231
- 218 | ID | tvg-id=id | secilen=turksat (166 program) | turksat:166, tivibu:114
- 219 | ID.tr | tvg-id=idtr | secilen=openepg (22 program) | openepg:22
+ 214 | Hayat 2.tr | tvg-id=hayat2tr | secilen=openepg (76 program) | openepg:76
+ 215 | HAYAT PLUS.tr | tvg-id=hayatplustr | secilen=openepg (63 program) | openepg:63
+ 216 | HT SPOR HD | tvg-id=htspor | secilen=turksat (338 program) | turksat:338, tivibu:125
+ 217 | HT Spor.tr | tvg-id=htsportr | secilen=openepg (274 program) | openepg:274
+ 218 | ID | tvg-id=id | secilen=turksat (166 program) | turksat:166, tivibu:128
+ 219 | ID.tr | tvg-id=idtr | secilen=openepg (23 program) | openepg:23
  220 | Jazz'lı Sabahlar.tr | tvg-id=jazzlisabahlartr | secilen=openepg (21 program) | openepg:21
  221 | JOY FM.tr | tvg-id=joyfmtr | secilen=openepg (13 program) | openepg:13
  222 | Kablo Info | tvg-id=kabloinfo | secilen=turksat (42 program) | turksat:42
- 223 | Kablo Info.tr | tvg-id=kabloinfotr | secilen=openepg (13 program) | openepg:13
- 224 | KADIRGA TV.tr | tvg-id=kadirgatvtr | secilen=openepg (100 program) | openepg:100
+ 223 | Kablo Info.tr | tvg-id=kabloinfotr | secilen=openepg (12 program) | openepg:12
+ 224 | KADIRGA TV.tr | tvg-id=kadirgatvtr | secilen=openepg (117 program) | openepg:117
  225 | KAFA RADYO.tr | tvg-id=kafaradyotr | secilen=openepg (34 program) | openepg:34
- 226 | KANAL 16.tr | tvg-id=kanal16tr | secilen=openepg (88 program) | openepg:88
- 227 | KANAL 23.tr | tvg-id=kanal23tr | secilen=openepg (39 program) | openepg:39
- 228 | KANAL 26.tr | tvg-id=kanal26tr | secilen=openepg (63 program) | openepg:63
- 229 | KANAL 33.tr | tvg-id=kanal33tr | secilen=openepg (98 program) | openepg:98
- 230 | KANAL 7 | tvg-id=kanal7 | secilen=turksat (102 program) | tvplus:0, turksat:102, tivibu:58
- 231 | KANAL 7.tr | tvg-id=kanal7tr | secilen=openepg (63 program) | openepg:63
+ 226 | KANAL 16.tr | tvg-id=kanal16tr | secilen=openepg (120 program) | openepg:120
+ 227 | KANAL 23.tr | tvg-id=kanal23tr | secilen=openepg (38 program) | openepg:38
+ 228 | KANAL 26.tr | tvg-id=kanal26tr | secilen=openepg (77 program) | openepg:77
+ 229 | KANAL 33.tr | tvg-id=kanal33tr | secilen=openepg (117 program) | openepg:117
+ 230 | KANAL 7 | tvg-id=kanal7 | secilen=turksat (102 program) | tvplus:0, turksat:102, tivibu:53
+ 231 | KANAL 7.tr | tvg-id=kanal7tr | secilen=openepg (78 program) | openepg:78
  232 | Kanal B | tvg-id=kanalb | secilen=turksat (166 program) | turksat:166
- 233 | Kanal B.tr | tvg-id=kanalbtr | secilen=openepg (60 program) | openepg:60
+ 233 | Kanal B.tr | tvg-id=kanalbtr | secilen=openepg (58 program) | openepg:58
  234 | KANAL D | tvg-id=kanald | secilen=turksat (85 program) | tvplus:0, turksat:170, tivibu:81
  235 | Kanal D.tr | tvg-id=kanaldtr | secilen=openepg (38 program) | openepg:38
- 236 | KANAL T.tr | tvg-id=kanalttr | secilen=openepg (20 program) | openepg:20
- 237 | KANAL V.tr | tvg-id=kanalvtr | secilen=openepg (236 program) | openepg:236
- 238 | KAZAKH TV.tr | tvg-id=kazakhtvtr | secilen=openepg (130 program) | openepg:130
- 239 | KBS TV.tr | tvg-id=kbstvtr | secilen=openepg (81 program) | openepg:81
+ 236 | KANAL T.tr | tvg-id=kanalttr | secilen=openepg (24 program) | openepg:24
+ 237 | KANAL V.tr | tvg-id=kanalvtr | secilen=openepg (281 program) | openepg:281
+ 238 | KAZAKH TV.tr | tvg-id=kazakhtvtr | secilen=openepg (105 program) | openepg:105
+ 239 | KBS TV.tr | tvg-id=kbstvtr | secilen=openepg (71 program) | openepg:71
  240 | Kbs World | tvg-id=kbsworld | secilen=turksat (185 program) | turksat:185
- 241 | Kbs World.tr | tvg-id=kbsworldtr | secilen=openepg (78 program) | openepg:78
- 242 | KIBRIS ADA TV.tr | tvg-id=kibrisadatvtr | secilen=openepg (117 program) | openepg:117
+ 241 | Kbs World.tr | tvg-id=kbsworldtr | secilen=openepg (70 program) | openepg:70
+ 242 | KIBRIS ADA TV.tr | tvg-id=kibrisadatvtr | secilen=openepg (132 program) | openepg:132
  243 | Kibris Genç TV | tvg-id=kibrisgenctv | secilen=turksat (179 program) | turksat:179
- 244 | Kibris Genç TV.tr | tvg-id=kibrisgenctvtr | secilen=openepg (122 program) | openepg:122
- 245 | KIBRIS TV.tr | tvg-id=kibristvtr | secilen=openepg (20 program) | openepg:20
- 246 | KLASİK MÜZİK.tr | tvg-id=klasikmuziktr | secilen=openepg (40 program) | openepg:40
+ 244 | Kibris Genç TV.tr | tvg-id=kibrisgenctvtr | secilen=openepg (147 program) | openepg:147
+ 245 | KIBRIS TV.tr | tvg-id=kibristvtr | secilen=openepg (24 program) | openepg:24
+ 246 | KLASİK MÜZİK.tr | tvg-id=klasikmuziktr | secilen=openepg (44 program) | openepg:44
  247 | Kon TV | tvg-id=kontv | secilen=turksat (172 program) | turksat:172
- 248 | Kon TV.tr | tvg-id=kontvtr | secilen=openepg (127 program) | openepg:127
+ 248 | Kon TV.tr | tvg-id=kontvtr | secilen=openepg (150 program) | openepg:150
  249 | Koza TV | tvg-id=kozatv | secilen=kozatv (7 program) | kozatv:7
  250 | KRAL FM.tr | tvg-id=kralfmtr | secilen=openepg (26 program) | openepg:26
  251 | KRAL POP RADYO.tr | tvg-id=kralpopradyotr | secilen=openepg (24 program) | openepg:24
- 252 | KralPop.tr | tvg-id=kralpoptr | secilen=openepg (83 program) | openepg:83
+ 252 | KralPop.tr | tvg-id=kralpoptr | secilen=openepg (97 program) | openepg:97
  253 | KRT TV | tvg-id=krttv | secilen=turksat (79 program) | turksat:79
- 254 | KRT TV.tr | tvg-id=krttvtr | secilen=openepg (51 program) | openepg:51
- 255 | KRT.tr | tvg-id=krttr | secilen=openepg (25 program) | openepg:25
+ 254 | KRT TV.tr | tvg-id=krttvtr | secilen=openepg (62 program) | openepg:62
+ 255 | KRT.tr | tvg-id=krttr | secilen=openepg (24 program) | openepg:24
  256 | Langlab | tvg-id=langlab | secilen=turksat (979 program) | turksat:979
- 257 | Langlab.tr | tvg-id=langlabtr | secilen=openepg (374 program) | openepg:374
+ 257 | Langlab.tr | tvg-id=langlabtr | secilen=openepg (362 program) | openepg:362
  258 | Lider Haber | tvg-id=liderhaber | secilen=turksat (129 program) | turksat:129
  259 | LIDER HABER.tr | tvg-id=liderhabertr | secilen=openepg (61 program) | openepg:61
- 260 | LIFETIME.tr | tvg-id=lifetimetr | secilen=openepg (80 program) | openepg:80
+ 260 | LIFETIME.tr | tvg-id=lifetimetr | secilen=openepg (66 program) | openepg:66
  261 | Lingotoons | tvg-id=lingotoons | secilen=turksat (1036 program) | turksat:1036
- 262 | Lingotoons.tr | tvg-id=lingotoonstr | secilen=openepg (392 program) | openepg:392
+ 262 | Lingotoons.tr | tvg-id=lingotoonstr | secilen=openepg (386 program) | openepg:386
  263 | Lounge'la Güne Merhaba.tr | tvg-id=loungelagunemerhabatr | secilen=openepg (21 program) | openepg:21
  264 | Love Nature | tvg-id=lovenature | secilen=turksat (196 program) | turksat:196, tivibu:107
  265 | Love Nature.tr | tvg-id=lovenaturetr | secilen=openepg (93 program) | openepg:93
  266 | Lâlegül | tvg-id=lalegul | secilen=turksat (122 program) | turksat:122
- 267 | Lâlegül.tr | tvg-id=lalegultr | secilen=openepg (44 program) | openepg:44
+ 267 | Lâlegül.tr | tvg-id=lalegultr | secilen=openepg (45 program) | openepg:45
  268 | MCM TOP.tr | tvg-id=mcmtoptr | secilen=openepg (17 program) | openepg:17
- 269 | MELTEM TV.tr | tvg-id=meltemtvtr | secilen=openepg (92 program) | openepg:92
- 270 | MEZZO.tr | tvg-id=mezzotr | secilen=openepg (42 program) | openepg:42
- 271 | Minika Go | tvg-id=minikago | secilen=tivibu (552 program) | turksat:292, tivibu:552
- 272 | Minika GO.tr | tvg-id=minikagotr | secilen=openepg (287 program) | openepg:287
- 273 | Minika Çocuk | tvg-id=minikacocuk | secilen=tivibu (645 program) | turksat:382, tivibu:645
- 274 | Minika Çocuk.tr | tvg-id=minikacocuktr | secilen=openepg (137 program) | openepg:137
- 275 | MOONBUG | tvg-id=moonbug | secilen=tivibu (127 program) | tivibu:129
+ 269 | MELTEM TV.tr | tvg-id=meltemtvtr | secilen=openepg (110 program) | openepg:110
+ 270 | MEZZO.tr | tvg-id=mezzotr | secilen=openepg (52 program) | openepg:52
+ 271 | Minika Go | tvg-id=minikago | secilen=tivibu (462 program) | turksat:292, tivibu:462
+ 272 | Minika GO.tr | tvg-id=minikagotr | secilen=openepg (280 program) | openepg:280
+ 273 | Minika Çocuk | tvg-id=minikacocuk | secilen=tivibu (638 program) | turksat:382, tivibu:638
+ 274 | Minika Çocuk.tr | tvg-id=minikacocuktr | secilen=openepg (285 program) | openepg:285
+ 275 | MOONBUG | tvg-id=moonbug | secilen=tivibu (128 program) | tivibu:130
  276 | Moonbug Kids | tvg-id=moonbugkids | secilen=turksat (308 program) | turksat:308
- 277 | MOONBUG KIDS TV.tr | tvg-id=moonbugkidstvtr | secilen=openepg (103 program) | openepg:103
- 278 | Moonbug Kids.tr | tvg-id=moonbugkidstr | secilen=openepg (112 program) | openepg:112
- 279 | Moonbug.tr | tvg-id=moonbugtr | secilen=openepg (211 program) | openepg:211
- 280 | MovieSmart Classic.tr | tvg-id=moviesmartclassictr | secilen=openepg (53 program) | openepg:53
+ 277 | MOONBUG KIDS TV.tr | tvg-id=moonbugkidstvtr | secilen=openepg (99 program) | openepg:99
+ 278 | Moonbug Kids.tr | tvg-id=moonbugkidstr | secilen=openepg (108 program) | openepg:108
+ 279 | Moonbug.tr | tvg-id=moonbugtr | secilen=openepg (241 program) | openepg:241
+ 280 | MovieSmart Classic.tr | tvg-id=moviesmartclassictr | secilen=openepg (51 program) | openepg:51
  281 | MovieSmart Türk.tr | tvg-id=moviesmartturktr | secilen=openepg (53 program) | openepg:53
  282 | Mutlu Sabahlar.tr | tvg-id=mutlusabahlartr | secilen=openepg (21 program) | openepg:21
  283 | MyZEN TV | tvg-id=myzentv | secilen=turksat (224 program) | turksat:224
- 284 | MyZEN TV.tr | tvg-id=myzentvtr | secilen=openepg (83 program) | openepg:83
+ 284 | MyZEN TV.tr | tvg-id=myzentvtr | secilen=openepg (80 program) | openepg:80
  285 | Nat Geo Wild.tr | tvg-id=natgeowildtr | secilen=openepg (106 program) | openepg:106
- 286 | NATIONAL GEOGRAPHIC | tvg-id=nationalgeographic | secilen=turksat (194 program) | tvplus:0, turksat:194, tivibu:123
- 287 | National Geographic Wild | tvg-id=nationalgeographicwild | secilen=turksat (219 program) | turksat:219, tivibu:152
- 288 | National Geographic.tr | tvg-id=nationalgeographictr | secilen=openepg (65 program) | openepg:65
+ 286 | NATIONAL GEOGRAPHIC | tvg-id=nationalgeographic | secilen=turksat (194 program) | tvplus:0, turksat:194, tivibu:166
+ 287 | National Geographic Wild | tvg-id=nationalgeographicwild | secilen=turksat (219 program) | turksat:219, tivibu:150
+ 288 | National Geographic.tr | tvg-id=nationalgeographictr | secilen=openepg (67 program) | openepg:67
  289 | NBA TV | tvg-id=nbatv | secilen=- (0 program) | tvplus:0
  290 | NBA TV.tr | tvg-id=nbatvtr | secilen=- (0 program) | openepg:0
  291 | Nhk World | tvg-id=nhkworld | secilen=turksat (526 program) | turksat:526
- 292 | NHK World English.tr | tvg-id=nhkworldenglishtr | secilen=openepg (208 program) | openepg:208
- 293 | NHK WORLD-JAPAN | tvg-id=nhkworldjapan | secilen=tivibu (275 program) | tivibu:276
- 294 | NHK WORLD-JAPAN.tr | tvg-id=nhkworldjapantr | secilen=openepg (100 program) | openepg:100
- 295 | Nhk World.tr | tvg-id=nhkworldtr | secilen=openepg (245 program) | openepg:245
- 296 | NHK.tr | tvg-id=nhktr | secilen=openepg (484 program) | openepg:484
+ 292 | NHK World English.tr | tvg-id=nhkworldenglishtr | secilen=openepg (185 program) | openepg:185
+ 293 | NHK WORLD-JAPAN | tvg-id=nhkworldjapan | secilen=tivibu (347 program) | tivibu:348
+ 294 | NHK WORLD-JAPAN.tr | tvg-id=nhkworldjapantr | secilen=openepg (97 program) | openepg:97
+ 295 | Nhk World.tr | tvg-id=nhkworldtr | secilen=openepg (217 program) | openepg:217
+ 296 | NHK.tr | tvg-id=nhktr | secilen=openepg (543 program) | openepg:543
  297 | NICK JR | tvg-id=nickjr | secilen=tivibu (195 program) | tivibu:196
- 298 | Nick Jr.tr | tvg-id=nickjrtr | secilen=openepg (254 program) | openepg:254
+ 298 | Nick Jr.tr | tvg-id=nickjrtr | secilen=openepg (220 program) | openepg:220
  299 | NICKELODEON | tvg-id=nickelodeon | secilen=tivibu (193 program) | tivibu:194
- 300 | Nickelodeon.tr | tvg-id=nickelodeontr | secilen=openepg (159 program) | openepg:159
+ 300 | Nickelodeon.tr | tvg-id=nickelodeontr | secilen=openepg (156 program) | openepg:156
  301 | NICKTOONS | tvg-id=nicktoons | secilen=tivibu (214 program) | tivibu:215
- 302 | NICKTOONS.tr | tvg-id=nicktoonstr | secilen=openepg (162 program) | openepg:162
- 303 | NOW | tvg-id=now | secilen=turksat (95 program) | tvplus:0, turksat:190, tivibu:77
- 304 | NOW.tr | tvg-id=nowtr | secilen=openepg (34 program) | openepg:34
+ 302 | NICKTOONS.tr | tvg-id=nicktoonstr | secilen=openepg (156 program) | openepg:156
+ 303 | NOW | tvg-id=now | secilen=turksat (95 program) | tvplus:0, turksat:190, tivibu:76
+ 304 | NOW.tr | tvg-id=nowtr | secilen=openepg (31 program) | openepg:31
  305 | NR1 DAMAR.tr | tvg-id=nr1damartr | secilen=openepg (13 program) | openepg:13
- 306 | NR1 RAP.tr | tvg-id=nr1raptr | secilen=openepg (25 program) | openepg:25
+ 306 | NR1 RAP.tr | tvg-id=nr1raptr | secilen=openepg (30 program) | openepg:30
  307 | NTV | tvg-id=ntv | secilen=turksat (491 program) | tvplus:0, turksat:982, tivibu:302
- 308 | NTV.tr | tvg-id=ntvtr | secilen=openepg (366 program) | openepg:366
- 309 | NUMBER1 TV.tr | tvg-id=number1tvtr | secilen=openepg (82 program) | openepg:82
+ 308 | NTV.tr | tvg-id=ntvtr | secilen=openepg (400 program) | openepg:400
+ 309 | NUMBER1 TV.tr | tvg-id=number1tvtr | secilen=openepg (100 program) | openepg:100
  310 | NUMBER1 TÜRK | tvg-id=number1turk | secilen=tivibu (116 program) | tivibu:116
  311 | NUMBER1 TÜRK.tr | tvg-id=number1turktr | secilen=openepg (83 program) | openepg:83
- 312 | OLAY TV.tr | tvg-id=olaytvtr | secilen=openepg (63 program) | openepg:63
+ 312 | OLAY TV.tr | tvg-id=olaytvtr | secilen=openepg (71 program) | openepg:71
  313 | OlayTürk | tvg-id=olayturk | secilen=turksat (42 program) | turksat:42
- 314 | OlayTürk.tr | tvg-id=olayturktr | secilen=openepg (13 program) | openepg:13
- 315 | OLDIES.tr | tvg-id=oldiestr | secilen=openepg (40 program) | openepg:40
- 316 | ON6 TV.tr | tvg-id=on6tvtr | secilen=openepg (180 program) | openepg:180
- 317 | ON6.tr | tvg-id=on6tr | secilen=openepg (180 program) | openepg:180
+ 314 | OlayTürk.tr | tvg-id=olayturktr | secilen=openepg (12 program) | openepg:12
+ 315 | OLDIES.tr | tvg-id=oldiestr | secilen=openepg (48 program) | openepg:48
+ 316 | ON6 TV.tr | tvg-id=on6tvtr | secilen=openepg (212 program) | openepg:212
+ 317 | ON6.tr | tvg-id=on6tr | secilen=openepg (215 program) | openepg:215
  318 | Planeta RTR | tvg-id=planetartr | secilen=turksat (132 program) | turksat:132
- 319 | Planeta RTR.tr | tvg-id=planetartrtr | secilen=openepg (38 program) | openepg:38
+ 319 | Planeta RTR.tr | tvg-id=planetartrtr | secilen=openepg (39 program) | openepg:39
  320 | POWER TV | tvg-id=powertv | secilen=tivibu (69 program) | tivibu:71
- 321 | Power TV.tr | tvg-id=powertvtr | secilen=openepg (27 program) | openepg:27
+ 321 | Power TV.tr | tvg-id=powertvtr | secilen=openepg (33 program) | openepg:33
  322 | POWER TÜRK | tvg-id=powerturk | secilen=tivibu (108 program) | tivibu:108
- 323 | Power Türk.tr | tvg-id=powerturktr | secilen=openepg (92 program) | openepg:92
+ 323 | Power Türk.tr | tvg-id=powerturktr | secilen=openepg (110 program) | openepg:110
  324 | RADYO VİVA.tr | tvg-id=radyovivatr | secilen=openepg (16 program) | openepg:16
- 325 | RAI1.tr | tvg-id=rai1tr | secilen=openepg (73 program) | openepg:73
+ 325 | RAI1.tr | tvg-id=rai1tr | secilen=openepg (75 program) | openepg:75
  326 | Retro Sabahlar.tr | tvg-id=retrosabahlartr | secilen=openepg (21 program) | openepg:21
  327 | RT ARABIC | tvg-id=rtarabic | secilen=tivibu (102 program) | tivibu:102
- 328 | RT ARABIC.tr | tvg-id=rtarabictr | secilen=openepg (48 program) | openepg:48
- 329 | RTR PLANETA.tr | tvg-id=rtrplanetatr | secilen=openepg (38 program) | openepg:38
+ 328 | RT ARABIC.tr | tvg-id=rtarabictr | secilen=openepg (47 program) | openepg:47
+ 329 | RTR PLANETA.tr | tvg-id=rtrplanetatr | secilen=openepg (31 program) | openepg:31
  330 | Russia 24 | tvg-id=russia24 | secilen=turksat (520 program) | turksat:520
- 331 | Russia 24.tr | tvg-id=russia24tr | secilen=openepg (248 program) | openepg:248
+ 331 | Russia 24.tr | tvg-id=russia24tr | secilen=openepg (201 program) | openepg:201
  332 | S SPORT | tvg-id=ssport | secilen=turksat (122 program) | tvplus:0, turksat:122
  333 | S SPORT 2 | tvg-id=ssport2 | secilen=turksat (123 program) | tvplus:0, turksat:123
- 334 | S Sport.tr | tvg-id=ssporttr | secilen=openepg (39 program) | openepg:39
- 335 | S Sport2.tr | tvg-id=ssport2tr | secilen=openepg (47 program) | openepg:47
- 336 | SAUDI QURAN | tvg-id=saudiquran | secilen=tivibu (48 program) | tivibu:49
+ 334 | S Sport.tr | tvg-id=ssporttr | secilen=openepg (43 program) | openepg:43
+ 335 | S Sport2.tr | tvg-id=ssport2tr | secilen=openepg (45 program) | openepg:45
+ 336 | SAUDI QURAN | tvg-id=saudiquran | secilen=tivibu (57 program) | tivibu:58
  337 | Saudi TV | tvg-id=sauditv | secilen=turksat (42 program) | turksat:42
- 338 | SEMERKAND.tr | tvg-id=semerkandtr | secilen=openepg (108 program) | openepg:108
+ 338 | SEMERKAND.tr | tvg-id=semerkandtr | secilen=openepg (129 program) | openepg:129
  339 | Show | tvg-id=show | secilen=turksat (83 program) | turksat:166
  340 | Show Max | tvg-id=showmax | secilen=showmax (61 program) | showmax:61
  341 | SHOW RADYO.tr | tvg-id=showradyotr | secilen=openepg (18 program) | openepg:18
  342 | SHOW TURK.tr | tvg-id=showturktr | secilen=openepg (40 program) | openepg:40
  343 | SHOW TV | tvg-id=showtv | secilen=tivibu (59 program) | tvplus:0, tivibu:63
  344 | Show TV.tr | tvg-id=showtvtr | secilen=openepg (30 program) | openepg:30
- 345 | ShowMax.tr | tvg-id=showmaxtr | secilen=openepg (44 program) | openepg:44
+ 345 | ShowMax.tr | tvg-id=showmaxtr | secilen=openepg (50 program) | openepg:50
  346 | Sinema 1001 | tvg-id=sinema1001 | secilen=turksat (86 program) | turksat:86, tivibu:110
  347 | Sinema 2 | tvg-id=sinema2 | secilen=tivibu (119 program) | turksat:92, tivibu:162
  348 | Sinema Aile 2 | tvg-id=sinemaaile2 | secilen=turksat (91 program) | turksat:91, tivibu:114
  349 | Sinema Aksiyon | tvg-id=sinemaaksiyon | secilen=tivibu (122 program) | turksat:91, tivibu:176
  350 | Sinema Aksiyon 2 | tvg-id=sinemaaksiyon2 | secilen=tivibu (128 program) | turksat:92, tivibu:183
  351 | Sinema Komedi 2 | tvg-id=sinemakomedi2 | secilen=tivibu (107 program) | turksat:96, tivibu:167
- 352 | Sinema TV 1002.tr | tvg-id=sinematv1002tr | secilen=openepg (58 program) | openepg:58
- 353 | Sinema TV Aile 2.tr | tvg-id=sinematvaile2tr | secilen=openepg (61 program) | openepg:61
- 354 | Sinema TV Aile.tr | tvg-id=sinematvailetr | secilen=openepg (61 program) | openepg:61
- 355 | Sinema TV Aksiyon 2.tr | tvg-id=sinematvaksiyon2tr | secilen=openepg (59 program) | openepg:59
- 356 | Sinema TV Comedy 2.tr | tvg-id=sinematvcomedy2tr | secilen=openepg (62 program) | openepg:62
- 357 | Sinema TV Comedy.tr | tvg-id=sinematvcomedytr | secilen=openepg (62 program) | openepg:62
+ 352 | Sinema TV 1002.tr | tvg-id=sinematv1002tr | secilen=openepg (66 program) | openepg:66
+ 353 | Sinema TV Aile 2.tr | tvg-id=sinematvaile2tr | secilen=openepg (71 program) | openepg:71
+ 354 | Sinema TV Aile.tr | tvg-id=sinematvailetr | secilen=openepg (71 program) | openepg:71
+ 355 | Sinema TV Aksiyon 2.tr | tvg-id=sinematvaksiyon2tr | secilen=openepg (68 program) | openepg:68
+ 356 | Sinema TV Comedy 2.tr | tvg-id=sinematvcomedy2tr | secilen=openepg (73 program) | openepg:73
+ 357 | Sinema TV Comedy.tr | tvg-id=sinematvcomedytr | secilen=openepg (73 program) | openepg:73
  358 | Sinema Yerli | tvg-id=sinemayerli | secilen=tivibu (120 program) | turksat:94, tivibu:177
  359 | Sinema Yerli 2 | tvg-id=sinemayerli2 | secilen=tivibu (122 program) | turksat:96, tivibu:180
  360 | SİNEMA 1001.tr | tvg-id=sinema1001tr | secilen=openepg (11 program) | openepg:11
  361 | SİNEMA 1002 | tvg-id=sinema1002 | secilen=turksat (88 program) | tvplus:0, turksat:88, tivibu:105
  362 | SİNEMA 1002.tr | tvg-id=sinema1002tr | secilen=openepg (29 program) | openepg:29
  363 | SİNEMA AİLE | tvg-id=sinemaaile | secilen=turksat (91 program) | tvplus:0, turksat:91, tivibu:141
- 364 | SİNEMA AİLE 2.tr | tvg-id=sinemaaile2tr | secilen=openepg (34 program) | openepg:34
- 365 | SİNEMA AİLE.tr | tvg-id=sinemaailetr | secilen=openepg (69 program) | openepg:69
- 366 | SİNEMA AKSİYON 2.tr | tvg-id=sinemaaksiyon2tr | secilen=openepg (29 program) | openepg:29
+ 364 | SİNEMA AİLE 2.tr | tvg-id=sinemaaile2tr | secilen=openepg (32 program) | openepg:32
+ 365 | SİNEMA AİLE.tr | tvg-id=sinemaailetr | secilen=openepg (82 program) | openepg:82
+ 366 | SİNEMA AKSİYON 2.tr | tvg-id=sinemaaksiyon2tr | secilen=openepg (28 program) | openepg:28
  367 | SİNEMA AKSİYON.tr | tvg-id=sinemaaksiyontr | secilen=openepg (12 program) | openepg:12
  368 | SİNEMA KOMEDİ | tvg-id=sinemakomedi | secilen=tivibu (119 program) | tvplus:0, turksat:95, tivibu:177
- 369 | SİNEMA KOMEDİ 2.tr | tvg-id=sinemakomedi2tr | secilen=openepg (12 program) | openepg:12
- 370 | SİNEMA KOMEDİ.tr | tvg-id=sinemakomeditr | secilen=openepg (62 program) | openepg:62
+ 369 | SİNEMA KOMEDİ 2.tr | tvg-id=sinemakomedi2tr | secilen=openepg (13 program) | openepg:13
+ 370 | SİNEMA KOMEDİ.tr | tvg-id=sinemakomeditr | secilen=openepg (74 program) | openepg:74
  371 | SİNEMA TV | tvg-id=sinematv | secilen=tivibu (112 program) | tvplus:0, turksat:90, tivibu:166
  372 | SİNEMA TV 1001 | tvg-id=sinematv1001 | secilen=- (0 program) | tvplus:0
  373 | SİNEMA TV 2 | tvg-id=sinematv2 | secilen=- (0 program) | tvplus:0
- 374 | SİNEMA TV 2.tr | tvg-id=sinematv2tr | secilen=openepg (30 program) | openepg:30
+ 374 | SİNEMA TV 2.tr | tvg-id=sinematv2tr | secilen=openepg (28 program) | openepg:28
  375 | SİNEMA TV AKSİYON | tvg-id=sinematvaksiyon | secilen=- (0 program) | tvplus:0
  376 | SİNEMA TV AKSİYON.tr | tvg-id=sinematvaksiyontr | secilen=openepg (28 program) | openepg:28
- 377 | SİNEMA TV.tr | tvg-id=sinematvtr | secilen=openepg (60 program) | openepg:60
- 378 | SİNEMA YERLİ 2.tr | tvg-id=sinemayerli2tr | secilen=openepg (62 program) | openepg:62
- 379 | SİNEMA YERLİ.tr | tvg-id=sinemayerlitr | secilen=openepg (62 program) | openepg:62
- 380 | SKY NEWS ARABIA.tr | tvg-id=skynewsarabiatr | secilen=openepg (182 program) | openepg:182
- 381 | SLOW TURK.tr | tvg-id=slowturktr | secilen=openepg (59 program) | openepg:59
- 382 | SpaceTOON | tvg-id=spacetoon | secilen=turksat (338 program) | turksat:338, tivibu:257
- 383 | Spacetoon.tr | tvg-id=spacetoontr | secilen=openepg (247 program) | openepg:247
- 384 | Spor Smart 2.tr | tvg-id=sporsmart2tr | secilen=openepg (38 program) | openepg:38
- 385 | Spor Smart.tr | tvg-id=sporsmarttr | secilen=openepg (40 program) | openepg:40
+ 377 | SİNEMA TV.tr | tvg-id=sinematvtr | secilen=openepg (71 program) | openepg:71
+ 378 | SİNEMA YERLİ 2.tr | tvg-id=sinemayerli2tr | secilen=openepg (75 program) | openepg:75
+ 379 | SİNEMA YERLİ.tr | tvg-id=sinemayerlitr | secilen=openepg (75 program) | openepg:75
+ 380 | SKY NEWS ARABIA.tr | tvg-id=skynewsarabiatr | secilen=openepg (220 program) | openepg:220
+ 381 | SLOW TURK.tr | tvg-id=slowturktr | secilen=openepg (71 program) | openepg:71
+ 382 | SpaceTOON | tvg-id=spacetoon | secilen=turksat (338 program) | turksat:338, tivibu:280
+ 383 | Spacetoon.tr | tvg-id=spacetoontr | secilen=openepg (292 program) | openepg:292
+ 384 | Spor Smart 2.tr | tvg-id=sporsmart2tr | secilen=openepg (35 program) | openepg:35
+ 385 | Spor Smart.tr | tvg-id=sporsmarttr | secilen=openepg (34 program) | openepg:34
  386 | SPORTS TV | tvg-id=sportstv | secilen=turksat (79 program) | tvplus:0, turksat:79
  387 | Sports TV.tr | tvg-id=sportstvtr | secilen=openepg (26 program) | openepg:26
  388 | Star | tvg-id=star | secilen=turksat (96 program) | turksat:184
@@ -394,145 +394,145 @@ TOPLAM KANAL: 536 | TOPLAM PROGRAM: 88641
  392 | SZC | tvg-id=szc | secilen=turksat (63 program) | turksat:63
  393 | SZC.tr | tvg-id=szctr | secilen=openepg (24 program) | openepg:24
  394 | SÖZCÜ TV.tr | tvg-id=sozcutvtr | secilen=openepg (29 program) | openepg:29
- 395 | tabii spor.tr | tvg-id=tabiisportr | secilen=openepg (33 program) | openepg:33
- 396 | tabii TV.tr | tvg-id=tabiitvtr | secilen=openepg (57 program) | openepg:57
+ 395 | tabii spor.tr | tvg-id=tabiisportr | secilen=openepg (32 program) | openepg:32
+ 396 | tabii TV.tr | tvg-id=tabiitvtr | secilen=openepg (60 program) | openepg:60
  397 | Tarih Tv | tvg-id=tarihtv | secilen=turksat (198 program) | turksat:198, tivibu:280
- 398 | TARIM TV.tr | tvg-id=tarimtvtr | secilen=openepg (30 program) | openepg:30
- 399 | TARİH TV.tr | tvg-id=tarihtvtr | secilen=openepg (67 program) | openepg:67
- 400 | Tay TV.tr | tvg-id=taytvtr | secilen=openepg (48 program) | openepg:48
+ 398 | TARIM TV.tr | tvg-id=tarimtvtr | secilen=openepg (36 program) | openepg:36
+ 399 | TARİH TV.tr | tvg-id=tarihtvtr | secilen=openepg (71 program) | openepg:71
+ 400 | Tay TV.tr | tvg-id=taytvtr | secilen=openepg (51 program) | openepg:51
  401 | TAŞ PLAK | tvg-id=tasplak | secilen=tivibu (41 program) | tivibu:41
- 402 | TAŞ PLAK.tr | tvg-id=tasplaktr | secilen=openepg (40 program) | openepg:40
+ 402 | TAŞ PLAK.tr | tvg-id=tasplaktr | secilen=openepg (48 program) | openepg:48
  403 | TELE 1 | tvg-id=tele1 | secilen=turksat (129 program) | tvplus:0, turksat:129
- 404 | TELE 1.tr | tvg-id=tele1tr | secilen=openepg (35 program) | openepg:35
+ 404 | TELE 1.tr | tvg-id=tele1tr | secilen=openepg (42 program) | openepg:42
  405 | Telenews.tr | tvg-id=telenewstr | secilen=- (0 program) | openepg:0
  406 | TEVE2 | tvg-id=teve2 | secilen=- (0 program) | tvplus:0
  407 | TGRT Belgesel.tr | tvg-id=tgrtbelgeseltr | secilen=- (0 program) | openepg:0
  408 | TGRT EU.tr | tvg-id=tgrteutr | secilen=- (0 program) | openepg:0
- 409 | TGRT HABER | tvg-id=tgrthaber | secilen=turksat (224 program) | tvplus:0, turksat:448, tivibu:94
- 410 | TGRT Haber.tr | tvg-id=tgrthabertr | secilen=openepg (145 program) | openepg:145
+ 409 | TGRT HABER | tvg-id=tgrthaber | secilen=turksat (224 program) | tvplus:0, turksat:448, tivibu:103
+ 410 | TGRT Haber.tr | tvg-id=tgrthabertr | secilen=openepg (181 program) | openepg:181
  411 | TH Türk Haber | tvg-id=thturkhaber | secilen=turksat (158 program) | turksat:158
  412 | Tinyteen | tvg-id=tinyteen | secilen=turksat (1153 program) | turksat:1153
- 413 | Tinyteen.tr | tvg-id=tinyteentr | secilen=openepg (431 program) | openepg:431
- 414 | tivibu SPOR 1.tr | tvg-id=tivibuspor1tr | secilen=openepg (71 program) | openepg:71
- 415 | tivibu SPOR 2.tr | tvg-id=tivibuspor2tr | secilen=openepg (26 program) | openepg:26
- 416 | tivibu SPOR 3.tr | tvg-id=tivibuspor3tr | secilen=openepg (26 program) | openepg:26
- 417 | tivibu SPOR 4.tr | tvg-id=tivibuspor4tr | secilen=openepg (26 program) | openepg:26
- 418 | tivibu SPOR.tr | tvg-id=tivibusportr | secilen=openepg (46 program) | openepg:46
+ 413 | Tinyteen.tr | tvg-id=tinyteentr | secilen=openepg (422 program) | openepg:422
+ 414 | tivibu SPOR 1.tr | tvg-id=tivibuspor1tr | secilen=openepg (86 program) | openepg:86
+ 415 | tivibu SPOR 2.tr | tvg-id=tivibuspor2tr | secilen=openepg (31 program) | openepg:31
+ 416 | tivibu SPOR 3.tr | tvg-id=tivibuspor3tr | secilen=openepg (31 program) | openepg:31
+ 417 | tivibu SPOR 4.tr | tvg-id=tivibuspor4tr | secilen=openepg (31 program) | openepg:31
+ 418 | tivibu SPOR.tr | tvg-id=tivibusportr | secilen=openepg (52 program) | openepg:52
  419 | tivibu TANITIM.tr | tvg-id=tivibutanitimtr | secilen=- (0 program) | openepg:0
- 420 | TİVİBU SPOR | tvg-id=tivibuspor | secilen=tivibu (89 program) | tivibu:90
- 421 | TİVİBU SPOR 1 | tvg-id=tivibuspor1 | secilen=tivibu (63 program) | tivibu:65
+ 420 | TİVİBU SPOR | tvg-id=tivibuspor | secilen=tivibu (116 program) | tivibu:117
+ 421 | TİVİBU SPOR 1 | tvg-id=tivibuspor1 | secilen=tivibu (82 program) | tivibu:86
  422 | TİVİBU SPOR 2 | tvg-id=tivibuspor2 | secilen=tivibu (30 program) | tivibu:30
- 423 | TİVİBU SPOR 3 | tvg-id=tivibuspor3 | secilen=tivibu (79 program) | tivibu:79
- 424 | TİVİBU SPOR 4 | tvg-id=tivibuspor4 | secilen=tivibu (40 program) | tivibu:40
+ 423 | TİVİBU SPOR 3 | tvg-id=tivibuspor3 | secilen=tivibu (46 program) | tivibu:46
+ 424 | TİVİBU SPOR 4 | tvg-id=tivibuspor4 | secilen=tivibu (34 program) | tivibu:34
  425 | TİVİBU TANITIM | tvg-id=tivibutanitim | secilen=tivibu (153 program) | tivibu:187
- 426 | TİVİBU ÇOCUK.tr | tvg-id=tivibucocuktr | secilen=openepg (40 program) | openepg:40
- 427 | TLC | tvg-id=tlc | secilen=tivibu (275 program) | tvplus:0, turksat:452, tivibu:406
- 428 | TLC.tr | tvg-id=tlctr | secilen=openepg (71 program) | openepg:71
+ 426 | TİVİBU ÇOCUK.tr | tvg-id=tivibucocuktr | secilen=openepg (44 program) | openepg:44
+ 427 | TLC | tvg-id=tlc | secilen=tivibu (276 program) | tvplus:0, turksat:452, tivibu:408
+ 428 | TLC.tr | tvg-id=tlctr | secilen=openepg (72 program) | openepg:72
  429 | TMB | tvg-id=tmb | secilen=turksat (119 program) | turksat:119
- 430 | TMB TV.tr | tvg-id=tmbtvtr | secilen=openepg (83 program) | openepg:83
- 431 | Tmb.tr | tvg-id=tmbtr | secilen=openepg (45 program) | openepg:45
+ 430 | TMB TV.tr | tvg-id=tmbtvtr | secilen=openepg (100 program) | openepg:100
+ 431 | Tmb.tr | tvg-id=tmbtr | secilen=openepg (44 program) | openepg:44
  432 | Trace Sport Stars | tvg-id=tracesportstars | secilen=turksat (336 program) | turksat:336
- 433 | Trace Sport Stars.tr | tvg-id=tracesportstarstr | secilen=openepg (126 program) | openepg:126
+ 433 | Trace Sport Stars.tr | tvg-id=tracesportstarstr | secilen=openepg (123 program) | openepg:123
  434 | Trace Urban | tvg-id=traceurban | secilen=turksat (83 program) | turksat:83
  435 | Trace Urban.tr | tvg-id=traceurbantr | secilen=openepg (28 program) | openepg:28
- 436 | TREK.tr | tvg-id=trektr | secilen=openepg (67 program) | openepg:67
- 437 | TRT 1 | tvg-id=trt1 | secilen=turksat (104 program) | tvplus:0, turksat:208, tivibu:97
+ 436 | TREK.tr | tvg-id=trektr | secilen=openepg (66 program) | openepg:66
+ 437 | TRT 1 | tvg-id=trt1 | secilen=turksat (104 program) | tvplus:0, turksat:208, tivibu:96
  438 | TRT 1.tr | tvg-id=trt1tr | secilen=openepg (49 program) | openepg:49
- 439 | TRT 2 | tvg-id=trt2 | secilen=turksat (214 program) | tvplus:0, turksat:214, tivibu:84
- 440 | TRT 2.tr | tvg-id=trt2tr | secilen=openepg (165 program) | openepg:165
+ 439 | TRT 2 | tvg-id=trt2 | secilen=turksat (214 program) | tvplus:0, turksat:214, tivibu:118
+ 440 | TRT 2.tr | tvg-id=trt2tr | secilen=openepg (182 program) | openepg:182
  441 | TRT 3 SPOR | tvg-id=trt3spor | secilen=tivibu (88 program) | tivibu:90
- 442 | TRT 3.tr | tvg-id=trt3tr | secilen=openepg (76 program) | openepg:76
- 443 | TRT 4K.tr | tvg-id=trttr | secilen=openepg (35 program) | openepg:35
+ 442 | TRT 3.tr | tvg-id=trt3tr | secilen=openepg (74 program) | openepg:74
+ 443 | TRT 4K.tr | tvg-id=trttr | secilen=openepg (16 program) | openepg:16
  444 | TRT Arabi | tvg-id=trtarabi | secilen=turksat (325 program) | turksat:325
- 445 | TRT Arabi.tr | tvg-id=trtarabitr | secilen=openepg (102 program) | openepg:102
+ 445 | TRT Arabi.tr | tvg-id=trtarabitr | secilen=openepg (100 program) | openepg:100
  446 | TRT AVAZ | tvg-id=trtavaz | secilen=turksat (377 program) | tvplus:0, turksat:377
- 447 | TRT Avaz.tr | tvg-id=trtavaztr | secilen=openepg (133 program) | openepg:133
+ 447 | TRT Avaz.tr | tvg-id=trtavaztr | secilen=openepg (65 program) | openepg:65
  448 | TRT BELGESEL | tvg-id=trtbelgesel | secilen=turksat (226 program) | tvplus:0, turksat:450, tivibu:111
- 449 | TRT Belgesel.tr | tvg-id=trtbelgeseltr | secilen=openepg (84 program) | openepg:84
- 450 | TRT Diyanet Çocuk | tvg-id=trtdiyanetcocuk | secilen=turksat (572 program) | turksat:572, tivibu:314
- 451 | TRT Diyanet Çocuk.tr | tvg-id=trtdiyanetcocuktr | secilen=openepg (395 program) | openepg:395
+ 449 | TRT Belgesel.tr | tvg-id=trtbelgeseltr | secilen=openepg (81 program) | openepg:81
+ 450 | TRT Diyanet Çocuk | tvg-id=trtdiyanetcocuk | secilen=turksat (572 program) | turksat:572, tivibu:398
+ 451 | TRT Diyanet Çocuk.tr | tvg-id=trtdiyanetcocuktr | secilen=openepg (452 program) | openepg:452
  452 | TRT Eba | tvg-id=trteba | secilen=turksat (322 program) | turksat:644, tivibu:105
- 453 | TRT Eba.tr | tvg-id=trtebatr | secilen=openepg (116 program) | openepg:116
- 454 | TRT El Arabiya.tr | tvg-id=trtelarabiyatr | secilen=openepg (236 program) | openepg:236
+ 453 | TRT Eba.tr | tvg-id=trtebatr | secilen=openepg (110 program) | openepg:110
+ 454 | TRT El Arabiya.tr | tvg-id=trtelarabiyatr | secilen=openepg (270 program) | openepg:270
  455 | TRT Genç | tvg-id=trtgenc | secilen=turksat (617 program) | turksat:617
  456 | TRT Genç.tr | tvg-id=trtgenctr | secilen=openepg (74 program) | openepg:74
  457 | TRT HABER | tvg-id=trthaber | secilen=turksat (199 program) | tvplus:0, turksat:398, tivibu:125
- 458 | TRT Haber.tr | tvg-id=trthabertr | secilen=openepg (68 program) | openepg:68
+ 458 | TRT Haber.tr | tvg-id=trthabertr | secilen=openepg (59 program) | openepg:59
  459 | TRT Kurdî | tvg-id=trtkurdi | secilen=turksat (193 program) | turksat:193
- 460 | TRT Kurdî.tr | tvg-id=trtkurditr | secilen=openepg (133 program) | openepg:133
- 461 | TRT Müzik.tr | tvg-id=trtmuziktr | secilen=openepg (146 program) | openepg:146
+ 460 | TRT Kurdî.tr | tvg-id=trtkurditr | secilen=openepg (151 program) | openepg:151
+ 461 | TRT Müzik.tr | tvg-id=trtmuziktr | secilen=openepg (168 program) | openepg:168
  462 | TRT MÜZİK | tvg-id=trtmuzik | secilen=turksat (228 program) | tvplus:0, turksat:228, tivibu:154
- 463 | TRT SPOR | tvg-id=trtspor | secilen=turksat (154 program) | tvplus:0, turksat:308, tivibu:126
+ 463 | TRT SPOR | tvg-id=trtspor | secilen=turksat (154 program) | tvplus:0, turksat:308, tivibu:109
  464 | TRT Spor Yıldız | tvg-id=trtsporyildiz | secilen=turksat (217 program) | turksat:217, tivibu:128
  465 | TRT Spor Yıldız.tr | tvg-id=trtsporyildiztr | secilen=openepg (117 program) | openepg:117
  466 | TRT Spor.tr | tvg-id=trtsportr | secilen=openepg (60 program) | openepg:60
  467 | TRT TÜRK | tvg-id=trtturk | secilen=turksat (255 program) | tvplus:0, turksat:255
- 468 | TRT Türk.tr | tvg-id=trtturktr | secilen=openepg (64 program) | openepg:64
+ 468 | TRT Türk.tr | tvg-id=trtturktr | secilen=openepg (30 program) | openepg:30
  469 | TRT World | tvg-id=trtworld | secilen=turksat (337 program) | turksat:337
- 470 | TRT World.tr | tvg-id=trtworldtr | secilen=openepg (225 program) | openepg:225
+ 470 | TRT World.tr | tvg-id=trtworldtr | secilen=openepg (272 program) | openepg:272
  471 | TRT ÇOCUK | tvg-id=trtcocuk | secilen=turksat (480 program) | tvplus:0, turksat:960, tivibu:380
  472 | TRT Çocuk.tr | tvg-id=trtcocuktr | secilen=openepg (250 program) | openepg:250
- 473 | TURKHABER.tr | tvg-id=turkhabertr | secilen=openepg (109 program) | openepg:109
+ 473 | TURKHABER.tr | tvg-id=turkhabertr | secilen=openepg (131 program) | openepg:131
  474 | tv 100 | tvg-id=tv100 | secilen=turksat (103 program) | tvplus:0, turksat:103, tivibu:50
- 475 | Tv 100.tr | tvg-id=tv100tr | secilen=openepg (30 program) | openepg:30
- 476 | TV 2 HD | tvg-id=tv2 | secilen=turksat (102 program) | turksat:102, tivibu:45
- 477 | TV 2.tr | tvg-id=tv2tr | secilen=openepg (66 program) | openepg:66
+ 475 | Tv 100.tr | tvg-id=tv100tr | secilen=openepg (37 program) | openepg:37
+ 476 | TV 2 HD | tvg-id=tv2 | secilen=turksat (102 program) | turksat:102, tivibu:59
+ 477 | TV 2.tr | tvg-id=tv2tr | secilen=openepg (77 program) | openepg:77
  478 | TV 264.tr | tvg-id=tv264tr | secilen=openepg (56 program) | openepg:56
  479 | TV 4 | tvg-id=tv4 | secilen=turksat (172 program) | turksat:172
- 480 | TV 4.tr | tvg-id=tv4tr | secilen=openepg (60 program) | openepg:60
+ 480 | TV 4.tr | tvg-id=tv4tr | secilen=openepg (58 program) | openepg:58
  481 | TV 42 | tvg-id=tv42 | secilen=turksat (161 program) | turksat:161
- 482 | TV 42.tr | tvg-id=tv42tr | secilen=openepg (45 program) | openepg:45
+ 482 | TV 42.tr | tvg-id=tv42tr | secilen=openepg (63 program) | openepg:63
  483 | TV 5 | tvg-id=tv5 | secilen=turksat (797 program) | turksat:797
  484 | Tv 5 Monde Europe | tvg-id=tv5mondeeurope | secilen=turksat (388 program) | turksat:388
- 485 | TV 5.tr | tvg-id=tv5tr | secilen=openepg (549 program) | openepg:549
- 486 | TV 8 | tvg-id=tv8 | secilen=turksat (82 program) | tvplus:0, turksat:164, tivibu:58
+ 485 | TV 5.tr | tvg-id=tv5tr | secilen=openepg (660 program) | openepg:660
+ 486 | TV 8 | tvg-id=tv8 | secilen=turksat (82 program) | tvplus:0, turksat:164, tivibu:62
  487 | TV 8,5 | tvg-id=tv85 | secilen=turksat (101 program) | tvplus:0, turksat:101, tivibu:44
- 488 | TV 8.tr | tvg-id=tv8tr | secilen=openepg (30 program) | openepg:30
- 489 | TV 85.tr | tvg-id=tv85tr | secilen=openepg (30 program) | openepg:30
- 490 | TV Net.tr | tvg-id=tvnettr | secilen=openepg (181 program) | openepg:181
+ 488 | TV 8.tr | tvg-id=tv8tr | secilen=openepg (27 program) | openepg:27
+ 489 | TV 85.tr | tvg-id=tv85tr | secilen=openepg (31 program) | openepg:31
+ 490 | TV Net.tr | tvg-id=tvnettr | secilen=openepg (218 program) | openepg:218
  491 | TV+ Ekstra.tr | tvg-id=tvekstratr | secilen=openepg (21 program) | openepg:21
  492 | TV+ Info.tr | tvg-id=tvinfotr | secilen=openepg (19 program) | openepg:19
  493 | TV+ Keşfet Aksiyon.tr | tvg-id=tvkesfetaksiyontr | secilen=- (0 program) | openepg:0
  494 | TV+ Keşfet Drama.tr | tvg-id=tvkesfetdramatr | secilen=- (0 program) | openepg:0
  495 | TV1 | tvg-id=tv1 | secilen=turksat (42 program) | turksat:42
- 496 | TV1.tr | tvg-id=tv1tr | secilen=openepg (13 program) | openepg:13
+ 496 | TV1.tr | tvg-id=tv1tr | secilen=openepg (12 program) | openepg:12
  497 | TV5 MONDE | tvg-id=tv5monde | secilen=tivibu (246 program) | tivibu:251
- 498 | TV5 Monde Europe.tr | tvg-id=tv5mondeeuropetr | secilen=openepg (137 program) | openepg:137
- 499 | TV5 MONDE.tr | tvg-id=tv5mondetr | secilen=openepg (134 program) | openepg:134
- 500 | Tvnet | tvg-id=tvnet | secilen=turksat (274 program) | turksat:274, tivibu:117
- 501 | TVT.tr | tvg-id=tvttr | secilen=openepg (62 program) | openepg:62
+ 498 | TV5 Monde Europe.tr | tvg-id=tv5mondeeuropetr | secilen=openepg (127 program) | openepg:127
+ 499 | TV5 MONDE.tr | tvg-id=tv5mondetr | secilen=openepg (127 program) | openepg:127
+ 500 | Tvnet | tvg-id=tvnet | secilen=turksat (274 program) | turksat:274, tivibu:109
+ 501 | TVT.tr | tvg-id=tvttr | secilen=openepg (49 program) | openepg:49
  502 | TYT Türk | tvg-id=tytturk | secilen=turksat (159 program) | turksat:159
- 503 | TYT Türk.tr | tvg-id=tytturktr | secilen=openepg (55 program) | openepg:55
+ 503 | TYT Türk.tr | tvg-id=tytturktr | secilen=openepg (51 program) | openepg:51
  504 | TÜRK HALK MÜZİĞİ | tvg-id=turkhalkmuzigi | secilen=tivibu (57 program) | tivibu:57
  505 | TÜRK HALK MÜZİĞİ.tr | tvg-id=turkhalkmuzigitr | secilen=openepg (28 program) | openepg:28
  506 | TÜRK SANAT MÜZİĞİ | tvg-id=turksanatmuzigi | secilen=tivibu (49 program) | tivibu:49
  507 | TÜRK SANAT MÜZİĞİ.tr | tvg-id=turksanatmuzigitr | secilen=openepg (36 program) | openepg:36
  508 | Türkmeneli TV | tvg-id=turkmenelitv | secilen=turksat (187 program) | turksat:187
- 509 | Türkmeneli TV.tr | tvg-id=turkmenelitvtr | secilen=openepg (67 program) | openepg:67
+ 509 | Türkmeneli TV.tr | tvg-id=turkmenelitvtr | secilen=openepg (59 program) | openepg:59
  510 | TÜRKÇE POP | tvg-id=turkcepop | secilen=tivibu (56 program) | tivibu:56
  511 | TÜRKÇE POP.tr | tvg-id=turkcepoptr | secilen=openepg (36 program) | openepg:36
  512 | TÜRKÇE SLOW | tvg-id=turkceslow | secilen=tivibu (56 program) | tivibu:56
- 513 | TÜRKÇE SLOW.tr | tvg-id=turkceslowtr | secilen=openepg (40 program) | openepg:40
+ 513 | TÜRKÇE SLOW.tr | tvg-id=turkceslowtr | secilen=openepg (44 program) | openepg:44
  514 | Ulusal 1 | tvg-id=ulusal1 | secilen=turksat (86 program) | turksat:86
- 515 | Ulusal TV.tr | tvg-id=ulusaltvtr | secilen=openepg (24 program) | openepg:24
+ 515 | Ulusal TV.tr | tvg-id=ulusaltvtr | secilen=openepg (25 program) | openepg:25
  516 | Unutulmaz Akustikler.tr | tvg-id=unutulmazakustiklertr | secilen=openepg (21 program) | openepg:21
- 517 | UÇANKUŞ TV.tr | tvg-id=ucankustvtr | secilen=openepg (48 program) | openepg:48
+ 517 | UÇANKUŞ TV.tr | tvg-id=ucankustvtr | secilen=openepg (52 program) | openepg:52
  518 | Vav TV | tvg-id=vavtv | secilen=turksat (147 program) | turksat:147
- 519 | Vav TV.tr | tvg-id=vavtvtr | secilen=openepg (55 program) | openepg:55
+ 519 | Vav TV.tr | tvg-id=vavtvtr | secilen=openepg (56 program) | openepg:56
  520 | Viasat Explore | tvg-id=viasatexplore | secilen=turksat (223 program) | turksat:223
- 521 | Viasat Explore.tr | tvg-id=viasatexploretr | secilen=openepg (151 program) | openepg:151
- 522 | Viasat History | tvg-id=viasathistory | secilen=turksat (201 program) | turksat:201, tivibu:110
- 523 | Viasat History.tr | tvg-id=viasathistorytr | secilen=openepg (66 program) | openepg:66
- 524 | VIASAT NATURE - HISTORY.tr | tvg-id=viasatnaturehistorytr | secilen=openepg (68 program) | openepg:68
+ 521 | Viasat Explore.tr | tvg-id=viasatexploretr | secilen=openepg (181 program) | openepg:181
+ 522 | Viasat History | tvg-id=viasathistory | secilen=turksat (201 program) | turksat:201, tivibu:119
+ 523 | Viasat History.tr | tvg-id=viasathistorytr | secilen=openepg (65 program) | openepg:65
+ 524 | VIASAT NATURE - HISTORY.tr | tvg-id=viasatnaturehistorytr | secilen=openepg (66 program) | openepg:66
  525 | W-Sport | tvg-id=wsport | secilen=turksat (121 program) | turksat:121
  526 | W-Sport.tr | tvg-id=wsporttr | secilen=openepg (64 program) | openepg:64
  527 | YABAN TV.tr | tvg-id=yabantvtr | secilen=openepg (67 program) | openepg:67
- 528 | YABANCI POP | tvg-id=yabancipop | secilen=tivibu (33 program) | tivibu:33
- 529 | YABANCI POP.tr | tvg-id=yabancipoptr | secilen=openepg (40 program) | openepg:40
- 530 | YABANCI ROCK | tvg-id=yabancirock | secilen=tivibu (24 program) | tivibu:24
- 531 | YABANCI ROCK.tr | tvg-id=yabancirocktr | secilen=openepg (40 program) | openepg:40
- 532 | ÇALIŞIRKEN.tr | tvg-id=calisirkentr | secilen=openepg (40 program) | openepg:40
- 533 | ÇİFTÇİ TV.tr | tvg-id=ciftcitvtr | secilen=openepg (118 program) | openepg:118
- 534 | Çocuk Smart.tr | tvg-id=cocuksmarttr | secilen=openepg (206 program) | openepg:206
+ 528 | YABANCI POP | tvg-id=yabancipop | secilen=tivibu (32 program) | tivibu:32
+ 529 | YABANCI POP.tr | tvg-id=yabancipoptr | secilen=openepg (44 program) | openepg:44
+ 530 | YABANCI ROCK | tvg-id=yabancirock | secilen=tivibu (33 program) | tivibu:33
+ 531 | YABANCI ROCK.tr | tvg-id=yabancirocktr | secilen=openepg (44 program) | openepg:44
+ 532 | ÇALIŞIRKEN.tr | tvg-id=calisirkentr | secilen=openepg (44 program) | openepg:44
+ 533 | ÇİFTÇİ TV.tr | tvg-id=ciftcitvtr | secilen=openepg (141 program) | openepg:141
+ 534 | Çocuk Smart.tr | tvg-id=cocuksmarttr | secilen=openepg (236 program) | openepg:236
  535 | ÜLKE TV | tvg-id=ulketv | secilen=turksat (135 program) | tvplus:0, turksat:135, tivibu:105
- 536 | Ülke TV.tr | tvg-id=ulketvtr | secilen=openepg (77 program) | openepg:77
+ 536 | Ülke TV.tr | tvg-id=ulketvtr | secilen=openepg (96 program) | openepg:96
